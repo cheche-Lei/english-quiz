@@ -76,7 +76,7 @@ export default function QuestionPage({ params }: { params: { id: string } }) {
   }
 
   // Navigation: sort all IDs
-  const allIds = [...questionById.keys()].sort((a, b) => a - b);
+  const allIds = Array.from(questionById.keys()).sort((a, b) => a - b);
   const idx = allIds.indexOf(id);
   const prevId = idx > 0 ? allIds[idx - 1] : null;
   const nextId = idx < allIds.length - 1 ? allIds[idx + 1] : null;
