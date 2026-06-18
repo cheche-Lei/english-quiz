@@ -1,0 +1,9882 @@
+[
+  {
+    "id": 1,
+    "word": "in",
+    "type": "function_word",
+    "meaning": "在；於",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 2,
+    "word": "the",
+    "type": "function_word",
+    "meaning": "定冠詞（特指）",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 3,
+    "word": "literary",
+    "type": "content_word",
+    "meaning": "文學的；文學性的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 4,
+    "word": "history",
+    "type": "content_word",
+    "meaning": "歷史",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 5,
+    "word": "of",
+    "type": "function_word",
+    "meaning": "的；關於",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 6,
+    "word": "world",
+    "type": "content_word",
+    "meaning": "世界；全球",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 7,
+    "word": "two",
+    "type": "content_word",
+    "meaning": "兩個；二",
+    "phonetic": null,
+    "part_of_speech": "num"
+  },
+  {
+    "id": 8,
+    "word": "greatest",
+    "type": "content_word",
+    "meaning": "最偉大的；最優秀的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 9,
+    "word": "love",
+    "type": "content_word",
+    "meaning": "愛情；愛",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 10,
+    "word": "stories",
+    "type": "content_word",
+    "meaning": "故事；敘述",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 11,
+    "word": "have",
+    "type": "function_word",
+    "meaning": "有；擁有",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 12,
+    "word": "always",
+    "type": "content_word",
+    "meaning": "總是；始終",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 13,
+    "word": "been",
+    "type": "function_word",
+    "meaning": "是（完成式助動詞）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 14,
+    "word": "very",
+    "type": "function_word",
+    "meaning": "非常；相當",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 15,
+    "word": "popular",
+    "type": "content_word",
+    "meaning": "受歡迎的；流行的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 16,
+    "word": "and",
+    "type": "function_word",
+    "meaning": "和；以及",
+    "phonetic": null,
+    "part_of_speech": "conj"
+  },
+  {
+    "id": 17,
+    "word": "-",
+    "type": "content_word",
+    "meaning": "（標點符號）",
+    "phonetic": null,
+    "part_of_speech": "punct"
+  },
+  {
+    "id": 18,
+    "word": "shakespeare's",
+    "type": "content_word",
+    "meaning": "莎士比亞的",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 19,
+    "word": "romeo",
+    "type": "content_word",
+    "meaning": "羅密歐（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 20,
+    "word": "juliet",
+    "type": "content_word",
+    "meaning": "茱麗葉（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 21,
+    "word": "chinese",
+    "type": "content_word",
+    "meaning": "中文的；中國的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 22,
+    "word": "folk",
+    "type": "content_word",
+    "meaning": "民間的；民俗的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 23,
+    "word": "tale",
+    "type": "content_word",
+    "meaning": "故事；傳說",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 24,
+    "word": "cowherd",
+    "type": "content_word",
+    "meaning": "牧牛人；牛郎",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 25,
+    "word": "weaver",
+    "type": "content_word",
+    "meaning": "織工；織女",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 26,
+    "word": "girl",
+    "type": "content_word",
+    "meaning": "女孩；少女",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 27,
+    "word": "intertwining",
+    "type": "content_word",
+    "meaning": "相互交織的；纏繞的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 28,
+    "word": "influential",
+    "type": "content_word",
+    "meaning": "具影響力的；有影響的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 29,
+    "word": "arguable",
+    "type": "content_word",
+    "meaning": "有爭議的；可論辯的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 30,
+    "word": "sensible",
+    "type": "content_word",
+    "meaning": "明智的；合理的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 31,
+    "word": "some",
+    "type": "function_word",
+    "meaning": "一些；某些",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 32,
+    "word": "critics",
+    "type": "content_word",
+    "meaning": "批評家；評論者",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 33,
+    "word": "argue",
+    "type": "content_word",
+    "meaning": "爭論；主張",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 34,
+    "word": "that",
+    "type": "function_word",
+    "meaning": "那個；連接詞",
+    "phonetic": null,
+    "part_of_speech": "conj"
+  },
+  {
+    "id": 35,
+    "word": "if",
+    "type": "function_word",
+    "meaning": "如果；假設",
+    "phonetic": null,
+    "part_of_speech": "conj"
+  },
+  {
+    "id": 36,
+    "word": "people",
+    "type": "content_word",
+    "meaning": "人們；民眾",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 37,
+    "word": "rely",
+    "type": "content_word",
+    "meaning": "依賴；信賴",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 38,
+    "word": "on",
+    "type": "function_word",
+    "meaning": "在…上；關於",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 39,
+    "word": "alternative",
+    "type": "content_word",
+    "meaning": "替代的；另一種選擇",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 40,
+    "word": "medicine",
+    "type": "content_word",
+    "meaning": "醫學；藥物",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 41,
+    "word": "too",
+    "type": "function_word",
+    "meaning": "也；太過",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 42,
+    "word": "much",
+    "type": "function_word",
+    "meaning": "很多；大量",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 43,
+    "word": "they",
+    "type": "function_word",
+    "meaning": "他們；她們",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 44,
+    "word": "could",
+    "type": "function_word",
+    "meaning": "能夠；可能",
+    "phonetic": null,
+    "part_of_speech": "modal"
+  },
+  {
+    "id": 45,
+    "word": "delay",
+    "type": "content_word",
+    "meaning": "延遲；推遲",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 46,
+    "word": "getting",
+    "type": "content_word",
+    "meaning": "獲得；得到",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 47,
+    "word": "treatment",
+    "type": "content_word",
+    "meaning": "治療；處理",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 48,
+    "word": "for",
+    "type": "function_word",
+    "meaning": "為了；對於",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 49,
+    "word": "potentially",
+    "type": "content_word",
+    "meaning": "潛在地；可能地",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 50,
+    "word": "serious",
+    "type": "content_word",
+    "meaning": "嚴重的；嚴肅的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 51,
+    "word": "problems",
+    "type": "content_word",
+    "meaning": "問題；困難",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 52,
+    "word": "or",
+    "type": "function_word",
+    "meaning": "或者；否則",
+    "phonetic": null,
+    "part_of_speech": "conj"
+  },
+  {
+    "id": 53,
+    "word": "possibly",
+    "type": "content_word",
+    "meaning": "可能地；或許",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 54,
+    "word": "illness",
+    "type": "content_word",
+    "meaning": "疾病；病痛",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 55,
+    "word": "well-known",
+    "type": "content_word",
+    "meaning": "眾所周知的；著名的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 56,
+    "word": "eye-catching",
+    "type": "content_word",
+    "meaning": "引人注目的；醒目的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 57,
+    "word": "life-threatening",
+    "type": "content_word",
+    "meaning": "危及生命的；致命的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 58,
+    "word": "long-lasting",
+    "type": "content_word",
+    "meaning": "持久的；長效的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 59,
+    "word": "sarah",
+    "type": "content_word",
+    "meaning": "薩拉（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 60,
+    "word": "marian's",
+    "type": "content_word",
+    "meaning": "瑪利安的（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 61,
+    "word": "help",
+    "type": "content_word",
+    "meaning": "幫助；協助",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 62,
+    "word": "she",
+    "type": "function_word",
+    "meaning": "她",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 63,
+    "word": "is",
+    "type": "function_word",
+    "meaning": "是",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 64,
+    "word": "thankful",
+    "type": "content_word",
+    "meaning": "感激的；感謝的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 65,
+    "word": "her",
+    "type": "function_word",
+    "meaning": "她的；她（受格）",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 66,
+    "word": "assistance",
+    "type": "content_word",
+    "meaning": "協助；援助",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 67,
+    "word": "obtains",
+    "type": "content_word",
+    "meaning": "獲得；取得",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 68,
+    "word": "endures",
+    "type": "content_word",
+    "meaning": "忍耐；持續",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 69,
+    "word": "motivates",
+    "type": "content_word",
+    "meaning": "激勵；促進",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 70,
+    "word": "appreciates",
+    "type": "content_word",
+    "meaning": "感激；欣賞；了解（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 71,
+    "word": "police",
+    "type": "content_word",
+    "meaning": "警察；警方",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 72,
+    "word": "are",
+    "type": "function_word",
+    "meaning": "是（複數）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 73,
+    "word": "still",
+    "type": "content_word",
+    "meaning": "仍然；靜止的",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 74,
+    "word": "how",
+    "type": "function_word",
+    "meaning": "如何；怎樣",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 75,
+    "word": "accident",
+    "type": "content_word",
+    "meaning": "意外事故",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 76,
+    "word": "happened",
+    "type": "content_word",
+    "meaning": "發生",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 77,
+    "word": "try",
+    "type": "content_word",
+    "meaning": "嘗試；努力",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 78,
+    "word": "to",
+    "type": "function_word",
+    "meaning": "到；向",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 79,
+    "word": "find",
+    "type": "content_word",
+    "meaning": "找到；發現",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 80,
+    "word": "more",
+    "type": "function_word",
+    "meaning": "更多；另外",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 81,
+    "word": "clues",
+    "type": "content_word",
+    "meaning": "線索；提示",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 82,
+    "word": "puzzling",
+    "type": "content_word",
+    "meaning": "令人費解的；困惑的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 83,
+    "word": "investigating",
+    "type": "content_word",
+    "meaning": "調查；偵查（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 84,
+    "word": "stalking",
+    "type": "content_word",
+    "meaning": "跟蹤；潛行",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 85,
+    "word": "reinforcing",
+    "type": "content_word",
+    "meaning": "強化；增強",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 86,
+    "word": "food",
+    "type": "content_word",
+    "meaning": "食物；食品",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 87,
+    "word": "does",
+    "type": "function_word",
+    "meaning": "做（助動詞）",
+    "phonetic": null,
+    "part_of_speech": "aux"
+  },
+  {
+    "id": 88,
+    "word": "not",
+    "type": "function_word",
+    "meaning": "不；否定",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 89,
+    "word": "contain",
+    "type": "content_word",
+    "meaning": "包含；容納",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 90,
+    "word": "any",
+    "type": "function_word",
+    "meaning": "任何；一些",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 91,
+    "word": "meat",
+    "type": "content_word",
+    "meaning": "肉類；肉食",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 92,
+    "word": "fish",
+    "type": "content_word",
+    "meaning": "魚；魚類",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 93,
+    "word": "country",
+    "type": "content_word",
+    "meaning": "國家；鄉村",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 94,
+    "word": "processed",
+    "type": "content_word",
+    "meaning": "加工的；處理過的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 95,
+    "word": "greasy",
+    "type": "content_word",
+    "meaning": "油膩的；油脂的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 96,
+    "word": "vegetarian",
+    "type": "content_word",
+    "meaning": "素食的；蔬食者（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 97,
+    "word": "simon",
+    "type": "content_word",
+    "meaning": "賽門（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 98,
+    "word": "he",
+    "type": "function_word",
+    "meaning": "他",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 99,
+    "word": "aggressive",
+    "type": "content_word",
+    "meaning": "侵略性的；好鬥的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 100,
+    "word": "prone",
+    "type": "content_word",
+    "meaning": "傾向於；易於",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 101,
+    "word": "cause",
+    "type": "content_word",
+    "meaning": "引起；原因",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 102,
+    "word": "an",
+    "type": "function_word",
+    "meaning": "一個（母音前）",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 103,
+    "word": "argument",
+    "type": "content_word",
+    "meaning": "爭論；論點",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 104,
+    "word": "manipulative",
+    "type": "content_word",
+    "meaning": "操縱的；手段圓滑的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 105,
+    "word": "confrontational",
+    "type": "content_word",
+    "meaning": "對抗性的；挑釁的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 106,
+    "word": "unanimous",
+    "type": "content_word",
+    "meaning": "一致同意的；全體贊成的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 107,
+    "word": "dubious",
+    "type": "content_word",
+    "meaning": "可疑的；不確定的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 108,
+    "word": "united",
+    "type": "content_word",
+    "meaning": "聯合的；統一的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 109,
+    "word": "nations",
+    "type": "content_word",
+    "meaning": "國家；民族",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 110,
+    "word": "educational",
+    "type": "content_word",
+    "meaning": "教育的；教育性的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 111,
+    "word": "scientific",
+    "type": "content_word",
+    "meaning": "科學的；科學性的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 112,
+    "word": "cultural",
+    "type": "content_word",
+    "meaning": "文化的；文化性的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 113,
+    "word": "organization",
+    "type": "content_word",
+    "meaning": "組織；機構",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 114,
+    "word": "usually",
+    "type": "content_word",
+    "meaning": "通常；一般來說",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 115,
+    "word": "unesco",
+    "type": "content_word",
+    "meaning": "聯合國教科文組織（縮寫）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 116,
+    "word": "abbreviated",
+    "type": "content_word",
+    "meaning": "縮寫的；簡稱的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 117,
+    "word": "associated",
+    "type": "content_word",
+    "meaning": "相關的；聯繫的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 118,
+    "word": "abstracted",
+    "type": "content_word",
+    "meaning": "摘要的；抽象的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 119,
+    "word": "affiliated",
+    "type": "content_word",
+    "meaning": "附屬的；附設的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 120,
+    "word": "extinction",
+    "type": "content_word",
+    "meaning": "滅絕；絕種",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 121,
+    "word": "bees",
+    "type": "content_word",
+    "meaning": "蜜蜂",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 122,
+    "word": "would",
+    "type": "function_word",
+    "meaning": "將要；會",
+    "phonetic": null,
+    "part_of_speech": "modal"
+  },
+  {
+    "id": 123,
+    "word": "effects",
+    "type": "content_word",
+    "meaning": "效果；影響",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 124,
+    "word": "all",
+    "type": "function_word",
+    "meaning": "所有；全部",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 125,
+    "word": "other",
+    "type": "function_word",
+    "meaning": "其他；另外的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 126,
+    "word": "living",
+    "type": "content_word",
+    "meaning": "活著的；生活的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 127,
+    "word": "things",
+    "type": "content_word",
+    "meaning": "事物；東西",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 128,
+    "word": "earth",
+    "type": "content_word",
+    "meaning": "地球；土地",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 129,
+    "word": "hypocritical",
+    "type": "content_word",
+    "meaning": "偽善的；虛偽的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 130,
+    "word": "extroverted",
+    "type": "content_word",
+    "meaning": "外向的；開朗的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 131,
+    "word": "vulnerable",
+    "type": "content_word",
+    "meaning": "脆弱的；易受傷的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 132,
+    "word": "catastrophic",
+    "type": "content_word",
+    "meaning": "災難性的；毀滅性的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 133,
+    "word": "delivery",
+    "type": "content_word",
+    "meaning": "遞送；配送",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 134,
+    "word": "person",
+    "type": "content_word",
+    "meaning": "人；個人",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 135,
+    "word": "was",
+    "type": "function_word",
+    "meaning": "是（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 136,
+    "word": "instructed",
+    "type": "content_word",
+    "meaning": "被指示的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 137,
+    "word": "handle",
+    "type": "content_word",
+    "meaning": "處理；搬運",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 138,
+    "word": "package",
+    "type": "content_word",
+    "meaning": "包裹；套餐",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 139,
+    "word": "with",
+    "type": "function_word",
+    "meaning": "與；一起",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 140,
+    "word": "utmost",
+    "type": "content_word",
+    "meaning": "最大的；極度的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 141,
+    "word": "care",
+    "type": "content_word",
+    "meaning": "照顧；小心",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 142,
+    "word": "fragile",
+    "type": "content_word",
+    "meaning": "易碎的；脆弱的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 143,
+    "word": "fertile",
+    "type": "content_word",
+    "meaning": "肥沃的；多產的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 144,
+    "word": "famished",
+    "type": "content_word",
+    "meaning": "極度飢餓的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 145,
+    "word": "fatigue",
+    "type": "content_word",
+    "meaning": "疲勞；疲憊",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 146,
+    "word": "everyone",
+    "type": "content_word",
+    "meaning": "每個人；大家",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 147,
+    "word": "has",
+    "type": "function_word",
+    "meaning": "有（現在完成）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 148,
+    "word": "talking",
+    "type": "content_word",
+    "meaning": "談話；說話",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 149,
+    "word": "about",
+    "type": "function_word",
+    "meaning": "關於；大約",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 150,
+    "word": "hyper-violent",
+    "type": "content_word",
+    "meaning": "極度暴力的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 151,
+    "word": "thriller",
+    "type": "content_word",
+    "meaning": "驚悚片；驚悚故事",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 152,
+    "word": "become",
+    "type": "content_word",
+    "meaning": "成為；變得",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 153,
+    "word": "a",
+    "type": "function_word",
+    "meaning": "一個（冠詞）",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 154,
+    "word": "massive",
+    "type": "content_word",
+    "meaning": "巨大的；大規模的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 155,
+    "word": "ever",
+    "type": "content_word",
+    "meaning": "曾經；從來",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 156,
+    "word": "since",
+    "type": "function_word",
+    "meaning": "自從；因為",
+    "phonetic": null,
+    "part_of_speech": "prep/conj"
+  },
+  {
+    "id": 157,
+    "word": "it",
+    "type": "function_word",
+    "meaning": "它；那",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 158,
+    "word": "launched",
+    "type": "content_word",
+    "meaning": "推出；發射",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 159,
+    "word": "netflix",
+    "type": "content_word",
+    "meaning": "Netflix（公司名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 160,
+    "word": "weeks",
+    "type": "content_word",
+    "meaning": "週；星期",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 161,
+    "word": "ago",
+    "type": "content_word",
+    "meaning": "以前；之前",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 162,
+    "word": "cast",
+    "type": "content_word",
+    "meaning": "演員陣容；選角",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 163,
+    "word": "fling",
+    "type": "content_word",
+    "meaning": "拋；甩；短暫戀情",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 164,
+    "word": "medium",
+    "type": "content_word",
+    "meaning": "媒介；媒體；中等的",
+    "phonetic": null,
+    "part_of_speech": "n/adj"
+  },
+  {
+    "id": 165,
+    "word": "hit",
+    "type": "content_word",
+    "meaning": "熱門作品；打擊；命中（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 166,
+    "word": "couples",
+    "type": "content_word",
+    "meaning": "夫妻；伴侶",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 167,
+    "word": "make",
+    "type": "content_word",
+    "meaning": "製作；使得",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 168,
+    "word": "vows",
+    "type": "content_word",
+    "meaning": "誓言；誓約",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 169,
+    "word": "promises",
+    "type": "content_word",
+    "meaning": "承諾；誓言",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 170,
+    "word": "each",
+    "type": "function_word",
+    "meaning": "每個；各自",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 171,
+    "word": "sickness",
+    "type": "content_word",
+    "meaning": "疾病；病痛",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 172,
+    "word": "health",
+    "type": "content_word",
+    "meaning": "健康；體健",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 173,
+    "word": "through",
+    "type": "content_word",
+    "meaning": "通過；經歷",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 174,
+    "word": "good",
+    "type": "content_word",
+    "meaning": "好的；善良的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 175,
+    "word": "bad",
+    "type": "content_word",
+    "meaning": "壞的；不好的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 176,
+    "word": "times",
+    "type": "content_word",
+    "meaning": "時光；次數",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 177,
+    "word": "embark",
+    "type": "content_word",
+    "meaning": "開始；著手；登船",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 178,
+    "word": "result",
+    "type": "content_word",
+    "meaning": "結果；後果",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 179,
+    "word": "come",
+    "type": "content_word",
+    "meaning": "來；出現",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 180,
+    "word": "up",
+    "type": "function_word",
+    "meaning": "向上；完成",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 181,
+    "word": "medicines",
+    "type": "content_word",
+    "meaning": "藥物；藥品",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 182,
+    "word": "should",
+    "type": "function_word",
+    "meaning": "應該；應當",
+    "phonetic": null,
+    "part_of_speech": "modal"
+  },
+  {
+    "id": 183,
+    "word": "be",
+    "type": "function_word",
+    "meaning": "是；存在",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 184,
+    "word": "reach",
+    "type": "content_word",
+    "meaning": "到達；接觸；範圍",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 185,
+    "word": "children",
+    "type": "content_word",
+    "meaning": "兒童；孩子們",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 186,
+    "word": "kept",
+    "type": "content_word",
+    "meaning": "保持；保存",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 187,
+    "word": "out",
+    "type": "function_word",
+    "meaning": "在外；向外",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 188,
+    "word": "cut",
+    "type": "content_word",
+    "meaning": "切；削減",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 189,
+    "word": "off",
+    "type": "content_word",
+    "meaning": "離開；關閉",
+    "phonetic": null,
+    "part_of_speech": "adv/prep"
+  },
+  {
+    "id": 190,
+    "word": "caught",
+    "type": "content_word",
+    "meaning": "抓住；捕捉",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 191,
+    "word": "nowadays",
+    "type": "content_word",
+    "meaning": "現在；當今",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 192,
+    "word": "there",
+    "type": "function_word",
+    "meaning": "那裡；存在句型",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 193,
+    "word": "plenty",
+    "type": "content_word",
+    "meaning": "足夠；豐富；大量",
+    "phonetic": null,
+    "part_of_speech": "n/adj"
+  },
+  {
+    "id": 194,
+    "word": "different",
+    "type": "content_word",
+    "meaning": "不同的；各種各樣的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 195,
+    "word": "methods",
+    "type": "content_word",
+    "meaning": "方法；方式",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 196,
+    "word": "teaching",
+    "type": "content_word",
+    "meaning": "教學；教導",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 197,
+    "word": "us",
+    "type": "function_word",
+    "meaning": "我們（受格）",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 198,
+    "word": "live",
+    "type": "content_word",
+    "meaning": "生活；居住",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 199,
+    "word": "longer",
+    "type": "content_word",
+    "meaning": "更長；更久",
+    "phonetic": null,
+    "part_of_speech": "adv/adj"
+  },
+  {
+    "id": 200,
+    "word": "from",
+    "type": "function_word",
+    "meaning": "從；自；來自",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 201,
+    "word": "impossible",
+    "type": "content_word",
+    "meaning": "不可能的；做不到的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 202,
+    "word": "diet",
+    "type": "content_word",
+    "meaning": "飲食；節食",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 203,
+    "word": "plans",
+    "type": "content_word",
+    "meaning": "計畫；方案",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 204,
+    "word": "rigorous",
+    "type": "content_word",
+    "meaning": "嚴格的；嚴謹的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 205,
+    "word": "yoga",
+    "type": "content_word",
+    "meaning": "瑜珈",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 206,
+    "word": "routines",
+    "type": "content_word",
+    "meaning": "例行程序；日常慣例",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 207,
+    "word": "suggest",
+    "type": "content_word",
+    "meaning": "建議；暗示；提議",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 208,
+    "word": "you",
+    "type": "function_word",
+    "meaning": "你；你們",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 209,
+    "word": "sleep",
+    "type": "content_word",
+    "meaning": "睡眠；睡覺",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 210,
+    "word": "before",
+    "type": "function_word",
+    "meaning": "在…之前；以前",
+    "phonetic": null,
+    "part_of_speech": "prep/conj"
+  },
+  {
+    "id": 211,
+    "word": "10:00",
+    "type": "content_word",
+    "meaning": "十點（時間）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 212,
+    "word": "p.m",
+    "type": "content_word",
+    "meaning": "下午；午後",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 213,
+    "word": "wake",
+    "type": "content_word",
+    "meaning": "醒來；喚醒",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 214,
+    "word": "at",
+    "type": "function_word",
+    "meaning": "在；於（時間/地點）",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 215,
+    "word": "4:00",
+    "type": "content_word",
+    "meaning": "四點（時間）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 216,
+    "word": "a.m",
+    "type": "content_word",
+    "meaning": "上午；午前",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 217,
+    "word": "practice",
+    "type": "content_word",
+    "meaning": "練習；實踐",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 218,
+    "word": "daily",
+    "type": "content_word",
+    "meaning": "每日的；日常的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 219,
+    "word": "which",
+    "type": "function_word",
+    "meaning": "哪個；關係代名詞",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 220,
+    "word": "what",
+    "type": "function_word",
+    "meaning": "什麼；哪些",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 221,
+    "word": "whom",
+    "type": "content_word",
+    "meaning": "誰（受格）；關係代名詞",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 222,
+    "word": "don't",
+    "type": "content_word",
+    "meaning": "不（縮寫）",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 223,
+    "word": "pay",
+    "type": "content_word",
+    "meaning": "支付；薪水",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 224,
+    "word": "your",
+    "type": "function_word",
+    "meaning": "你的；你們的",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 225,
+    "word": "first",
+    "type": "content_word",
+    "meaning": "第一；首先",
+    "phonetic": null,
+    "part_of_speech": "adj/adv"
+  },
+  {
+    "id": 226,
+    "word": "drink",
+    "type": "content_word",
+    "meaning": "飲料；喝酒",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 227,
+    "word": "it's",
+    "type": "content_word",
+    "meaning": "它是（縮寫）",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 228,
+    "word": "sale",
+    "type": "content_word",
+    "meaning": "拍賣；銷售；特賣",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 229,
+    "word": "season",
+    "type": "content_word",
+    "meaning": "季節；時節",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 230,
+    "word": "house",
+    "type": "content_word",
+    "meaning": "房子；家（慣用語：免費招待）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 231,
+    "word": "go",
+    "type": "content_word",
+    "meaning": "去；前往",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 232,
+    "word": "stress",
+    "type": "content_word",
+    "meaning": "壓力；強調",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 233,
+    "word": "relief",
+    "type": "content_word",
+    "meaning": "紓解；減輕；救濟",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 234,
+    "word": "one",
+    "type": "content_word",
+    "meaning": "一個；某人",
+    "phonetic": null,
+    "part_of_speech": "num/pron"
+  },
+  {
+    "id": 235,
+    "word": "most",
+    "type": "function_word",
+    "meaning": "最多；大多數",
+    "phonetic": null,
+    "part_of_speech": "det/adv"
+  },
+  {
+    "id": 236,
+    "word": "important",
+    "type": "content_word",
+    "meaning": "重要的；重大的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 237,
+    "word": "factors",
+    "type": "content_word",
+    "meaning": "因素；要素",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 238,
+    "word": "life",
+    "type": "content_word",
+    "meaning": "生命；生活；人生",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 239,
+    "word": "suitable",
+    "type": "content_word",
+    "meaning": "適合的；恰當的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 240,
+    "word": "releasing",
+    "type": "content_word",
+    "meaning": "釋放；發行",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 241,
+    "word": "having",
+    "type": "content_word",
+    "meaning": "有；擁有（動名詞）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 242,
+    "word": "being",
+    "type": "function_word",
+    "meaning": "存在；身為",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 243,
+    "word": "working",
+    "type": "content_word",
+    "meaning": "工作；運作",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 244,
+    "word": "three",
+    "type": "content_word",
+    "meaning": "三；三個",
+    "phonetic": null,
+    "part_of_speech": "num"
+  },
+  {
+    "id": 245,
+    "word": "jobs",
+    "type": "content_word",
+    "meaning": "工作；職位",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 246,
+    "word": "while",
+    "type": "function_word",
+    "meaning": "當…時；雖然",
+    "phonetic": null,
+    "part_of_speech": "conj"
+  },
+  {
+    "id": 247,
+    "word": "attending",
+    "type": "content_word",
+    "meaning": "參加；出席",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 248,
+    "word": "school",
+    "type": "content_word",
+    "meaning": "學校；上學",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 249,
+    "word": "i",
+    "type": "function_word",
+    "meaning": "我",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 250,
+    "word": "hope",
+    "type": "content_word",
+    "meaning": "希望；期望；盼望",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 251,
+    "word": "bring",
+    "type": "content_word",
+    "meaning": "帶來；攜帶；導致",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 252,
+    "word": "community",
+    "type": "content_word",
+    "meaning": "社群；社區",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 253,
+    "word": "his",
+    "type": "function_word",
+    "meaning": "他的",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 254,
+    "word": "knees",
+    "type": "content_word",
+    "meaning": "膝蓋",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 255,
+    "word": "end",
+    "type": "content_word",
+    "meaning": "結束；盡頭；目的",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 256,
+    "word": "mountains",
+    "type": "content_word",
+    "meaning": "山脈；山",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 257,
+    "word": "molehills",
+    "type": "content_word",
+    "meaning": "鼴鼠丘；（比喻）小事",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 258,
+    "word": "bite",
+    "type": "content_word",
+    "meaning": "咬；一口",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 259,
+    "word": "than",
+    "type": "function_word",
+    "meaning": "比；超過",
+    "phonetic": null,
+    "part_of_speech": "prep/conj"
+  },
+  {
+    "id": 260,
+    "word": "can",
+    "type": "function_word",
+    "meaning": "能夠；允許",
+    "phonetic": null,
+    "part_of_speech": "modal"
+  },
+  {
+    "id": 261,
+    "word": "chew",
+    "type": "content_word",
+    "meaning": "咀嚼；嚼",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 262,
+    "word": "loud",
+    "type": "content_word",
+    "meaning": "大聲的；喧嘩的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 263,
+    "word": "voice",
+    "type": "content_word",
+    "meaning": "聲音；嗓音",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 264,
+    "word": "colorful",
+    "type": "content_word",
+    "meaning": "色彩豐富的；生動的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 265,
+    "word": "outfit",
+    "type": "content_word",
+    "meaning": "服裝；裝備",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 266,
+    "word": "martha",
+    "type": "content_word",
+    "meaning": "馬莎（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 267,
+    "word": "gets",
+    "type": "content_word",
+    "meaning": "得到；到達",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 268,
+    "word": "attention",
+    "type": "content_word",
+    "meaning": "注意力；關注",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 269,
+    "word": "cuts",
+    "type": "content_word",
+    "meaning": "切割；削減",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 270,
+    "word": "takes",
+    "type": "content_word",
+    "meaning": "拿；採用",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 271,
+    "word": "hike",
+    "type": "content_word",
+    "meaning": "遠足；健行",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 272,
+    "word": "center",
+    "type": "content_word",
+    "meaning": "中心；中央",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 273,
+    "word": "stage",
+    "type": "content_word",
+    "meaning": "舞台；階段",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 274,
+    "word": "stays",
+    "type": "content_word",
+    "meaning": "停留；保持",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 275,
+    "word": "put",
+    "type": "content_word",
+    "meaning": "放置；放入",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 276,
+    "word": "current",
+    "type": "content_word",
+    "meaning": "目前的；現今",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 277,
+    "word": "white",
+    "type": "content_word",
+    "meaning": "白色的；白色",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 278,
+    "word": "rhino",
+    "type": "content_word",
+    "meaning": "犀牛",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 279,
+    "word": "population",
+    "type": "content_word",
+    "meaning": "人口；族群",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 280,
+    "word": "only",
+    "type": "function_word",
+    "meaning": "只有；僅僅",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 281,
+    "word": "17,000",
+    "type": "content_word",
+    "meaning": "一萬七千",
+    "phonetic": null,
+    "part_of_speech": "num"
+  },
+  {
+    "id": 282,
+    "word": "18,000",
+    "type": "content_word",
+    "meaning": "一萬八千",
+    "phonetic": null,
+    "part_of_speech": "num"
+  },
+  {
+    "id": 283,
+    "word": "estimated",
+    "type": "content_word",
+    "meaning": "估計的；估算的",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 284,
+    "word": "estimating",
+    "type": "content_word",
+    "meaning": "估計；推算",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 285,
+    "word": "estimates",
+    "type": "content_word",
+    "meaning": "估計；評估",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 286,
+    "word": "bought",
+    "type": "content_word",
+    "meaning": "購買",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 287,
+    "word": "last",
+    "type": "content_word",
+    "meaning": "最後的；上一個；持續",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 288,
+    "word": "year",
+    "type": "content_word",
+    "meaning": "年；年份",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 289,
+    "word": "money",
+    "type": "content_word",
+    "meaning": "金錢；錢財",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 290,
+    "word": "then",
+    "type": "function_word",
+    "meaning": "然後；當時；那麼",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 291,
+    "word": "had",
+    "type": "function_word",
+    "meaning": "有（過去式）；助動詞",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 292,
+    "word": "sally",
+    "type": "content_word",
+    "meaning": "薩莉（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 293,
+    "word": "likes",
+    "type": "content_word",
+    "meaning": "喜歡",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 294,
+    "word": "vegetable",
+    "type": "content_word",
+    "meaning": "蔬菜；植物的",
+    "phonetic": null,
+    "part_of_speech": "n/adj"
+  },
+  {
+    "id": 295,
+    "word": "general",
+    "type": "content_word",
+    "meaning": "一般的；普遍的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 296,
+    "word": "broccoli",
+    "type": "content_word",
+    "meaning": "花椰菜；青花菜",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 297,
+    "word": "particular",
+    "type": "content_word",
+    "meaning": "特定的；挑剔的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 298,
+    "word": "hand",
+    "type": "content_word",
+    "meaning": "手；協助",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 299,
+    "word": "truth",
+    "type": "content_word",
+    "meaning": "真相；真實；事實",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 300,
+    "word": "example",
+    "type": "content_word",
+    "meaning": "例子；範例；榜樣",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 301,
+    "word": "no",
+    "type": "function_word",
+    "meaning": "沒有；不",
+    "phonetic": null,
+    "part_of_speech": "det/adv"
+  },
+  {
+    "id": 302,
+    "word": "denying",
+    "type": "content_word",
+    "meaning": "否認；否定",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 303,
+    "word": "quality",
+    "type": "content_word",
+    "meaning": "品質；素質",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 304,
+    "word": "service",
+    "type": "content_word",
+    "meaning": "服務；維修",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 305,
+    "word": "main",
+    "type": "content_word",
+    "meaning": "主要的；最重要的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 306,
+    "word": "standard",
+    "type": "content_word",
+    "meaning": "標準；水準",
+    "phonetic": null,
+    "part_of_speech": "n/adj"
+  },
+  {
+    "id": 307,
+    "word": "hotels",
+    "type": "content_word",
+    "meaning": "飯店；旅館",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 308,
+    "word": "judged",
+    "type": "content_word",
+    "meaning": "評判；判斷",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 309,
+    "word": "billionaire",
+    "type": "content_word",
+    "meaning": "億萬富翁；大富豪",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 310,
+    "word": "happy",
+    "type": "content_word",
+    "meaning": "快樂的；高興的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 311,
+    "word": "donate",
+    "type": "content_word",
+    "meaning": "捐贈；捐款",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 312,
+    "word": "million",
+    "type": "content_word",
+    "meaning": "百萬",
+    "phonetic": null,
+    "part_of_speech": "num"
+  },
+  {
+    "id": 313,
+    "word": "charity",
+    "type": "content_word",
+    "meaning": "慈善；慈善機構",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 314,
+    "word": "because",
+    "type": "function_word",
+    "meaning": "因為；由於",
+    "phonetic": null,
+    "part_of_speech": "conj"
+  },
+  {
+    "id": 315,
+    "word": "just",
+    "type": "function_word",
+    "meaning": "剛剛；只是；公正的",
+    "phonetic": null,
+    "part_of_speech": "adv/adj"
+  },
+  {
+    "id": 316,
+    "word": "him",
+    "type": "function_word",
+    "meaning": "他（受格）",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 317,
+    "word": "drop",
+    "type": "content_word",
+    "meaning": "下降；滴；微量",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 318,
+    "word": "bucket",
+    "type": "content_word",
+    "meaning": "水桶；大量",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 319,
+    "word": "pipe",
+    "type": "content_word",
+    "meaning": "管道；煙斗",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 320,
+    "word": "dream",
+    "type": "content_word",
+    "meaning": "夢想；夢境",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 321,
+    "word": "lion's",
+    "type": "content_word",
+    "meaning": "獅子的（所有格）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 322,
+    "word": "share",
+    "type": "content_word",
+    "meaning": "份額；分享；股份",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 323,
+    "word": "long",
+    "type": "content_word",
+    "meaning": "長的；渴望；長久",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 324,
+    "word": "shot",
+    "type": "content_word",
+    "meaning": "射擊；照片；注射；嘗試",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 325,
+    "word": "we",
+    "type": "function_word",
+    "meaning": "我們",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 326,
+    "word": "our",
+    "type": "function_word",
+    "meaning": "我們的",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 327,
+    "word": "trip",
+    "type": "content_word",
+    "meaning": "旅行；旅程",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 328,
+    "word": "advance",
+    "type": "content_word",
+    "meaning": "事先；提前；前進",
+    "phonetic": null,
+    "part_of_speech": "adv/v"
+  },
+  {
+    "id": 329,
+    "word": "booked",
+    "type": "content_word",
+    "meaning": "預訂；預約",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 330,
+    "word": "seats",
+    "type": "content_word",
+    "meaning": "座位；議席",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 331,
+    "word": "planned",
+    "type": "content_word",
+    "meaning": "計畫的；預謀的",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 332,
+    "word": "plan",
+    "type": "content_word",
+    "meaning": "計畫；方案；打算",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 333,
+    "word": "essential",
+    "type": "content_word",
+    "meaning": "必要的；基本的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 334,
+    "word": "these",
+    "type": "function_word",
+    "meaning": "這些",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 335,
+    "word": "instructions",
+    "type": "content_word",
+    "meaning": "說明；指示",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 336,
+    "word": "carefully",
+    "type": "content_word",
+    "meaning": "仔細地；謹慎地",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 337,
+    "word": "ensure",
+    "type": "content_word",
+    "meaning": "確保；保證",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 338,
+    "word": "computer",
+    "type": "content_word",
+    "meaning": "電腦；計算機",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 339,
+    "word": "system",
+    "type": "content_word",
+    "meaning": "系統；制度",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 340,
+    "word": "technical",
+    "type": "content_word",
+    "meaning": "技術的；技術性的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 341,
+    "word": "capabilities",
+    "type": "content_word",
+    "meaning": "能力；能耐",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 342,
+    "word": "needs",
+    "type": "content_word",
+    "meaning": "需求；必要性",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 343,
+    "word": "fulfil",
+    "type": "content_word",
+    "meaning": "履行；完成；達成",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 344,
+    "word": "task",
+    "type": "content_word",
+    "meaning": "任務；工作；職責",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 345,
+    "word": "reads",
+    "type": "content_word",
+    "meaning": "閱讀（第三人稱）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 346,
+    "word": "read",
+    "type": "content_word",
+    "meaning": "閱讀；讀懂",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 347,
+    "word": "must",
+    "type": "content_word",
+    "meaning": "必須；一定",
+    "phonetic": null,
+    "part_of_speech": "modal"
+  },
+  {
+    "id": 348,
+    "word": "please",
+    "type": "content_word",
+    "meaning": "請；取悅",
+    "phonetic": null,
+    "part_of_speech": "v/adv"
+  },
+  {
+    "id": 349,
+    "word": "note",
+    "type": "content_word",
+    "meaning": "注意；筆記；便條",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 350,
+    "word": "applications",
+    "type": "content_word",
+    "meaning": "申請；應用程式",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 351,
+    "word": "received",
+    "type": "content_word",
+    "meaning": "收到；接受",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 352,
+    "word": "friday",
+    "type": "content_word",
+    "meaning": "星期五",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 353,
+    "word": "december",
+    "type": "content_word",
+    "meaning": "十二月",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 354,
+    "word": "10",
+    "type": "content_word",
+    "meaning": "十；第十",
+    "phonetic": null,
+    "part_of_speech": "num"
+  },
+  {
+    "id": 355,
+    "word": "late",
+    "type": "content_word",
+    "meaning": "遲的；晚的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 356,
+    "word": "submission",
+    "type": "content_word",
+    "meaning": "提交；投降；順從",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 357,
+    "word": "will",
+    "type": "function_word",
+    "meaning": "將；會（助動詞）；意志力",
+    "phonetic": null,
+    "part_of_speech": "modal/n"
+  },
+  {
+    "id": 358,
+    "word": "accepted",
+    "type": "content_word",
+    "meaning": "接受的；被接受的",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 359,
+    "word": "later",
+    "type": "content_word",
+    "meaning": "之後；後來；稍後",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 360,
+    "word": "less",
+    "type": "function_word",
+    "meaning": "較少；更少",
+    "phonetic": null,
+    "part_of_speech": "adv/det"
+  },
+  {
+    "id": 361,
+    "word": "sooner",
+    "type": "content_word",
+    "meaning": "更早；盡快；寧可",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 362,
+    "word": "scientists",
+    "type": "content_word",
+    "meaning": "科學家",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 363,
+    "word": "analyzing",
+    "type": "content_word",
+    "meaning": "分析；研究",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 364,
+    "word": "same",
+    "type": "content_word",
+    "meaning": "相同的；一樣的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 365,
+    "word": "data",
+    "type": "content_word",
+    "meaning": "資料；數據",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 366,
+    "word": "may",
+    "type": "function_word",
+    "meaning": "可能；也許（助動詞）",
+    "phonetic": null,
+    "part_of_speech": "modal"
+  },
+  {
+    "id": 367,
+    "word": "arrive",
+    "type": "content_word",
+    "meaning": "到達；抵達",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 368,
+    "word": "wholly",
+    "type": "content_word",
+    "meaning": "完全地；全部地",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 369,
+    "word": "sometimes",
+    "type": "content_word",
+    "meaning": "有時候；偶爾",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 370,
+    "word": "interpretations",
+    "type": "content_word",
+    "meaning": "解釋；詮釋",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 371,
+    "word": "unsuitable",
+    "type": "content_word",
+    "meaning": "不適合的；不相配的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 372,
+    "word": "unintelligible",
+    "type": "content_word",
+    "meaning": "難以理解的；不清楚的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 373,
+    "word": "conflicting",
+    "type": "content_word",
+    "meaning": "相互矛盾的；衝突的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 374,
+    "word": "invalid",
+    "type": "content_word",
+    "meaning": "無效的；不成立的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 375,
+    "word": "developing",
+    "type": "content_word",
+    "meaning": "發展中的；開發中的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 376,
+    "word": "countries",
+    "type": "content_word",
+    "meaning": "國家",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 377,
+    "word": "sales",
+    "type": "content_word",
+    "meaning": "銷售額；銷售",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 378,
+    "word": "imported",
+    "type": "content_word",
+    "meaning": "進口的；引進的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 379,
+    "word": "brands",
+    "type": "content_word",
+    "meaning": "品牌；商標",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 380,
+    "word": "severely",
+    "type": "content_word",
+    "meaning": "嚴重地；嚴格地",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 381,
+    "word": "affected",
+    "type": "content_word",
+    "meaning": "受影響的；受感染的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 382,
+    "word": "by",
+    "type": "function_word",
+    "meaning": "被；由；在…旁邊",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 383,
+    "word": "widespread",
+    "type": "content_word",
+    "meaning": "廣泛的；普遍的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 384,
+    "word": "availability",
+    "type": "content_word",
+    "meaning": "可用性；可取得性",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 385,
+    "word": "cheaper",
+    "type": "content_word",
+    "meaning": "較便宜的；更廉價的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 386,
+    "word": "goods",
+    "type": "content_word",
+    "meaning": "貨物；商品",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 387,
+    "word": "look",
+    "type": "content_word",
+    "meaning": "看起來；外觀",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 388,
+    "word": "almost",
+    "type": "content_word",
+    "meaning": "幾乎；差不多",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 389,
+    "word": "exactly",
+    "type": "content_word",
+    "meaning": "確切地；正好地",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 390,
+    "word": "counterfeit",
+    "type": "content_word",
+    "meaning": "偽造的；仿冒的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 391,
+    "word": "smuggled",
+    "type": "content_word",
+    "meaning": "走私的；偷運的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 392,
+    "word": "circulated",
+    "type": "content_word",
+    "meaning": "流通的；傳播的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 393,
+    "word": "predominated",
+    "type": "content_word",
+    "meaning": "佔優勢的；主導的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 394,
+    "word": "french",
+    "type": "content_word",
+    "meaning": "法語；法國的",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 395,
+    "word": "philosopher",
+    "type": "content_word",
+    "meaning": "哲學家；思想家",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 396,
+    "word": "jean-paul",
+    "type": "content_word",
+    "meaning": "讓-保羅（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 397,
+    "word": "sartre's",
+    "type": "content_word",
+    "meaning": "沙特的（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 398,
+    "word": "writing",
+    "type": "content_word",
+    "meaning": "寫作；文字；著作",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 399,
+    "word": "theme",
+    "type": "content_word",
+    "meaning": "主題；議題",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 400,
+    "word": "man",
+    "type": "content_word",
+    "meaning": "男人；人類",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 401,
+    "word": "alone",
+    "type": "content_word",
+    "meaning": "獨自的；單獨的；僅僅",
+    "phonetic": null,
+    "part_of_speech": "adj/adv"
+  },
+  {
+    "id": 402,
+    "word": "shape",
+    "type": "content_word",
+    "meaning": "形狀；塑造",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 403,
+    "word": "own",
+    "type": "content_word",
+    "meaning": "自己的；擁有",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 404,
+    "word": "phenomenal",
+    "type": "content_word",
+    "meaning": "現象般的；驚人的；非凡的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 405,
+    "word": "observant",
+    "type": "content_word",
+    "meaning": "觀察力強的；細心的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 406,
+    "word": "superficial",
+    "type": "content_word",
+    "meaning": "膚淺的；表面的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 407,
+    "word": "dominant",
+    "type": "content_word",
+    "meaning": "主導的；支配的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 408,
+    "word": "safe",
+    "type": "content_word",
+    "meaning": "安全的；保險箱",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 409,
+    "word": "recommended",
+    "type": "content_word",
+    "meaning": "推薦的；建議的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 410,
+    "word": "doctors",
+    "type": "content_word",
+    "meaning": "醫生；博士",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 411,
+    "word": "get",
+    "type": "content_word",
+    "meaning": "得到；取得；變得",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 412,
+    "word": "fertility",
+    "type": "content_word",
+    "meaning": "生育力；肥沃；繁殖力",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 413,
+    "word": "control",
+    "type": "content_word",
+    "meaning": "控制；管理；操控",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 414,
+    "word": "counteractive",
+    "type": "content_word",
+    "meaning": "反制的；中和的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 415,
+    "word": "contradictory",
+    "type": "content_word",
+    "meaning": "矛盾的；相互衝突的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 416,
+    "word": "contrastive",
+    "type": "content_word",
+    "meaning": "對比的；比較的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 417,
+    "word": "contraceptive",
+    "type": "content_word",
+    "meaning": "避孕的；避孕藥（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 418,
+    "word": "prices",
+    "type": "content_word",
+    "meaning": "價格；定價",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 419,
+    "word": "soaring",
+    "type": "content_word",
+    "meaning": "急速上升的；高飛的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 420,
+    "word": "government",
+    "type": "content_word",
+    "meaning": "政府；治理；統治",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 421,
+    "word": "trying",
+    "type": "content_word",
+    "meaning": "嘗試；努力",
+    "phonetic": null,
+    "part_of_speech": "v/adj"
+  },
+  {
+    "id": 422,
+    "word": "hard",
+    "type": "content_word",
+    "meaning": "辛苦地；困難的；硬的",
+    "phonetic": null,
+    "part_of_speech": "adv/adj"
+  },
+  {
+    "id": 423,
+    "word": "fight",
+    "type": "content_word",
+    "meaning": "對抗；打擊；戰鬥",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 424,
+    "word": "inflation",
+    "type": "content_word",
+    "meaning": "通貨膨脹；通膨（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 425,
+    "word": "deflation",
+    "type": "content_word",
+    "meaning": "通貨緊縮",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 426,
+    "word": "reflation",
+    "type": "content_word",
+    "meaning": "再通貨膨脹",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 427,
+    "word": "conflation",
+    "type": "content_word",
+    "meaning": "混合；融合",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 428,
+    "word": "interpersonal",
+    "type": "content_word",
+    "meaning": "人際的；人與人之間的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 429,
+    "word": "relationship",
+    "type": "content_word",
+    "meaning": "關係；人際關係；戀情",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 430,
+    "word": "take",
+    "type": "content_word",
+    "meaning": "拿；接受；採取",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 431,
+    "word": "place",
+    "type": "content_word",
+    "meaning": "地方；位置；放置",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 432,
+    "word": "physical",
+    "type": "content_word",
+    "meaning": "身體的；物理的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 433,
+    "word": "reality",
+    "type": "content_word",
+    "meaning": "現實；真實",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 434,
+    "word": "friends",
+    "type": "content_word",
+    "meaning": "朋友；好友",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 435,
+    "word": "fantastic",
+    "type": "content_word",
+    "meaning": "絕佳的；奇特的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 436,
+    "word": "realistic",
+    "type": "content_word",
+    "meaning": "現實的；實際的；逼真的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 437,
+    "word": "imaginary",
+    "type": "content_word",
+    "meaning": "虛構的；想像中的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 438,
+    "word": "imaginative",
+    "type": "content_word",
+    "meaning": "富有想像力的；創意的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 439,
+    "word": "john",
+    "type": "content_word",
+    "meaning": "約翰（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 440,
+    "word": "lost",
+    "type": "content_word",
+    "meaning": "失去；迷路",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 441,
+    "word": "effort",
+    "type": "content_word",
+    "meaning": "努力；用力；工夫",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 442,
+    "word": "save",
+    "type": "content_word",
+    "meaning": "拯救；節省；存檔",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 443,
+    "word": "child",
+    "type": "content_word",
+    "meaning": "孩子；小孩",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 444,
+    "word": "drowning",
+    "type": "content_word",
+    "meaning": "溺水；淹沒",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 445,
+    "word": "consequential",
+    "type": "content_word",
+    "meaning": "有重要後果的；自負的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 446,
+    "word": "conscientious",
+    "type": "content_word",
+    "meaning": "盡責的；謹慎的；一絲不苟的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 447,
+    "word": "contemporary",
+    "type": "content_word",
+    "meaning": "當代的；同時代的",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 448,
+    "word": "contemptuous",
+    "type": "content_word",
+    "meaning": "輕蔑的；藐視的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 449,
+    "word": "did",
+    "type": "function_word",
+    "meaning": "做（過去式助動詞）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 450,
+    "word": "so",
+    "type": "function_word",
+    "meaning": "所以；如此；那樣",
+    "phonetic": null,
+    "part_of_speech": "adv/conj"
+  },
+  {
+    "id": 451,
+    "word": "little",
+    "type": "content_word",
+    "meaning": "一點點；小的",
+    "phonetic": null,
+    "part_of_speech": "adj/adv"
+  },
+  {
+    "id": 452,
+    "word": "personal",
+    "type": "content_word",
+    "meaning": "個人的；親身的；私人的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 453,
+    "word": "prime",
+    "type": "content_word",
+    "meaning": "主要的；最初的；素數",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 454,
+    "word": "minister",
+    "type": "content_word",
+    "meaning": "部長；牧師；大臣",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 455,
+    "word": "aversion",
+    "type": "content_word",
+    "meaning": "厭惡；反感",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 456,
+    "word": "affection",
+    "type": "content_word",
+    "meaning": "感情；喜愛；情誼",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 457,
+    "word": "charisma",
+    "type": "content_word",
+    "meaning": "魅力；個人魅力；超凡吸引力（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 458,
+    "word": "affliction",
+    "type": "content_word",
+    "meaning": "痛苦；折磨；苦惱",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 459,
+    "word": "she's",
+    "type": "content_word",
+    "meaning": "她是（縮寫）",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 460,
+    "word": "recently",
+    "type": "content_word",
+    "meaning": "最近；近來；不久前",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 461,
+    "word": "following",
+    "type": "content_word",
+    "meaning": "緊接著的；下列的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 462,
+    "word": "heated",
+    "type": "content_word",
+    "meaning": "激烈的；加熱的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 463,
+    "word": "debate",
+    "type": "content_word",
+    "meaning": "辯論；討論；爭論",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 464,
+    "word": "political",
+    "type": "content_word",
+    "meaning": "政治的；政治性的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 465,
+    "word": "issues",
+    "type": "content_word",
+    "meaning": "議題；問題",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 466,
+    "word": "limelight",
+    "type": "content_word",
+    "meaning": "聚光燈；矚目；焦點（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 467,
+    "word": "daylight",
+    "type": "content_word",
+    "meaning": "日光；白天",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 468,
+    "word": "fanlight",
+    "type": "content_word",
+    "meaning": "扇形窗；採光窗",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 469,
+    "word": "apple",
+    "type": "content_word",
+    "meaning": "蘋果；蘋果公司",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 470,
+    "word": "light",
+    "type": "content_word",
+    "meaning": "燈光；光線；輕的",
+    "phonetic": null,
+    "part_of_speech": "n/adj"
+  },
+  {
+    "id": 471,
+    "word": "didn't",
+    "type": "content_word",
+    "meaning": "沒有做（縮寫）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 472,
+    "word": "my",
+    "type": "function_word",
+    "meaning": "我的",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 473,
+    "word": "high",
+    "type": "content_word",
+    "meaning": "高中；高的",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 474,
+    "word": "classmate",
+    "type": "content_word",
+    "meaning": "同班同學；同學",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 475,
+    "word": "until",
+    "type": "content_word",
+    "meaning": "直到；在…之前",
+    "phonetic": null,
+    "part_of_speech": "conj"
+  },
+  {
+    "id": 476,
+    "word": "introduced",
+    "type": "content_word",
+    "meaning": "介紹；引進",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 477,
+    "word": "herself",
+    "type": "content_word",
+    "meaning": "她自己；她本人",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 478,
+    "word": "me",
+    "type": "function_word",
+    "meaning": "我（受格）",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 479,
+    "word": "conference",
+    "type": "content_word",
+    "meaning": "會議；研討會",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 480,
+    "word": "recognize",
+    "type": "content_word",
+    "meaning": "認出；承認；識別（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 481,
+    "word": "forget",
+    "type": "content_word",
+    "meaning": "忘記；遺忘",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 482,
+    "word": "overlook",
+    "type": "content_word",
+    "meaning": "忽略；俯瞰；寬恕",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 483,
+    "word": "neglect",
+    "type": "content_word",
+    "meaning": "忽視；疏忽",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 484,
+    "word": "suspect",
+    "type": "content_word",
+    "meaning": "懷疑；嫌疑犯",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 485,
+    "word": "denies",
+    "type": "content_word",
+    "meaning": "否認；拒絕",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 486,
+    "word": "into",
+    "type": "function_word",
+    "meaning": "進入；到…裡面",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 487,
+    "word": "but",
+    "type": "function_word",
+    "meaning": "但是；然而；只是",
+    "phonetic": null,
+    "part_of_speech": "conj"
+  },
+  {
+    "id": 488,
+    "word": "quite",
+    "type": "function_word",
+    "meaning": "相當；非常；完全",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 489,
+    "word": "enough",
+    "type": "content_word",
+    "meaning": "足夠；充分",
+    "phonetic": null,
+    "part_of_speech": "adj/adv"
+  },
+  {
+    "id": 490,
+    "word": "convincing",
+    "type": "content_word",
+    "meaning": "令人信服的；有說服力的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 491,
+    "word": "evidence",
+    "type": "content_word",
+    "meaning": "證據；證明",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 492,
+    "word": "guilty",
+    "type": "content_word",
+    "meaning": "有罪的；內疚的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 493,
+    "word": "break",
+    "type": "content_word",
+    "meaning": "打破；休息；間斷",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 494,
+    "word": "proving",
+    "type": "content_word",
+    "meaning": "證明；驗證",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 495,
+    "word": "proven",
+    "type": "content_word",
+    "meaning": "已證明的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 496,
+    "word": "broken",
+    "type": "content_word",
+    "meaning": "破碎的；打破的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 497,
+    "word": "breaking",
+    "type": "content_word",
+    "meaning": "打破；突破",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 498,
+    "word": "prove",
+    "type": "content_word",
+    "meaning": "證明；驗證",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 499,
+    "word": "them",
+    "type": "function_word",
+    "meaning": "他們（受格）",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 500,
+    "word": "book",
+    "type": "content_word",
+    "meaning": "書；書籍；預訂",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 501,
+    "word": "next",
+    "type": "content_word",
+    "meaning": "下一個；接下來",
+    "phonetic": null,
+    "part_of_speech": "adj/adv"
+  },
+  {
+    "id": 502,
+    "word": "class",
+    "type": "content_word",
+    "meaning": "班級；課堂；等級",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 503,
+    "word": "their",
+    "type": "function_word",
+    "meaning": "他們的",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 504,
+    "word": "i'm",
+    "type": "content_word",
+    "meaning": "我是（縮寫）",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 505,
+    "word": "surprised",
+    "type": "content_word",
+    "meaning": "驚訝的；出人意料的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 506,
+    "word": "students",
+    "type": "content_word",
+    "meaning": "學生",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 507,
+    "word": "do",
+    "type": "function_word",
+    "meaning": "做；完成；助動詞",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 508,
+    "word": "nothing",
+    "type": "content_word",
+    "meaning": "沒有；無事；毫無",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 509,
+    "word": "study",
+    "type": "content_word",
+    "meaning": "學習；研究；書房",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 510,
+    "word": "studied",
+    "type": "content_word",
+    "meaning": "學習過（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 511,
+    "word": "studying",
+    "type": "content_word",
+    "meaning": "學習中",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 512,
+    "word": "inform",
+    "type": "content_word",
+    "meaning": "通知；告知",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 513,
+    "word": "parents",
+    "type": "content_word",
+    "meaning": "父母；家長",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 514,
+    "word": "misbehave",
+    "type": "content_word",
+    "meaning": "行為不端；不乖",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 515,
+    "word": "were",
+    "type": "function_word",
+    "meaning": "是（過去複數）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 516,
+    "word": "supposing",
+    "type": "content_word",
+    "meaning": "假設；如果",
+    "phonetic": null,
+    "part_of_speech": "conj"
+  },
+  {
+    "id": 517,
+    "word": "prepared",
+    "type": "content_word",
+    "meaning": "準備好的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 518,
+    "word": "comes",
+    "type": "content_word",
+    "meaning": "來；來到（第三人稱）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 519,
+    "word": "came",
+    "type": "content_word",
+    "meaning": "來（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 520,
+    "word": "adam",
+    "type": "content_word",
+    "meaning": "亞當（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 521,
+    "word": "lot",
+    "type": "content_word",
+    "meaning": "很多；一批；命運",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 522,
+    "word": "experience",
+    "type": "content_word",
+    "meaning": "經驗；經歷；體驗",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 523,
+    "word": "young",
+    "type": "content_word",
+    "meaning": "年輕的；幼小的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 524,
+    "word": "moreover",
+    "type": "content_word",
+    "meaning": "此外；而且；更重要的是",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 525,
+    "word": "considerable",
+    "type": "content_word",
+    "meaning": "相當大的；值得考慮的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 526,
+    "word": "patience",
+    "type": "content_word",
+    "meaning": "耐心；耐性；忍耐",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 527,
+    "word": "towards",
+    "type": "content_word",
+    "meaning": "朝向；針對；關於（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 528,
+    "word": "kim",
+    "type": "content_word",
+    "meaning": "金（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 529,
+    "word": "thinks",
+    "type": "content_word",
+    "meaning": "認為；思考",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 530,
+    "word": "going",
+    "type": "content_word",
+    "meaning": "前往；進行",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 531,
+    "word": "let",
+    "type": "content_word",
+    "meaning": "讓；允許；出租",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 532,
+    "word": "copy",
+    "type": "content_word",
+    "meaning": "複製；抄襲",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 533,
+    "word": "math",
+    "type": "content_word",
+    "meaning": "數學",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 534,
+    "word": "homework",
+    "type": "content_word",
+    "meaning": "家庭作業；功課",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 535,
+    "word": "beating",
+    "type": "content_word",
+    "meaning": "拍打；擊打",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 536,
+    "word": "around",
+    "type": "content_word",
+    "meaning": "在…周圍；約莫",
+    "phonetic": null,
+    "part_of_speech": "prep/adv"
+  },
+  {
+    "id": 537,
+    "word": "bush",
+    "type": "content_word",
+    "meaning": "灌木；叢林",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 538,
+    "word": "stuck",
+    "type": "content_word",
+    "meaning": "卡住的；困住的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 539,
+    "word": "between",
+    "type": "content_word",
+    "meaning": "在…之間；介於",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 540,
+    "word": "rock",
+    "type": "content_word",
+    "meaning": "岩石；搖滾；搖動",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 541,
+    "word": "barking",
+    "type": "content_word",
+    "meaning": "吠叫；狗吠",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 542,
+    "word": "wrong",
+    "type": "content_word",
+    "meaning": "錯誤的；不對的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 543,
+    "word": "tree",
+    "type": "content_word",
+    "meaning": "樹；樹木",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 544,
+    "word": "standing",
+    "type": "content_word",
+    "meaning": "站立；地位",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 545,
+    "word": "cannot",
+    "type": "content_word",
+    "meaning": "不能；無法",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 546,
+    "word": "new",
+    "type": "content_word",
+    "meaning": "新的；全新的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 547,
+    "word": "boss",
+    "type": "content_word",
+    "meaning": "老闆；主管；上司",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 548,
+    "word": "demanding",
+    "type": "content_word",
+    "meaning": "要求嚴格的；苛求的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 549,
+    "word": "over",
+    "type": "content_word",
+    "meaning": "超過；結束；跨越",
+    "phonetic": null,
+    "part_of_speech": "prep/adv"
+  },
+  {
+    "id": 550,
+    "word": "as",
+    "type": "function_word",
+    "meaning": "作為；像；當",
+    "phonetic": null,
+    "part_of_speech": "conj/prep"
+  },
+  {
+    "id": 551,
+    "word": "customer",
+    "type": "content_word",
+    "meaning": "顧客；客戶；消費者",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 552,
+    "word": "representative",
+    "type": "content_word",
+    "meaning": "代表；代理人；業務員",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 553,
+    "word": "deal",
+    "type": "content_word",
+    "meaning": "處理；交易；協議",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 554,
+    "word": "complaints",
+    "type": "content_word",
+    "meaning": "抱怨；投訴",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 555,
+    "word": "clients",
+    "type": "content_word",
+    "meaning": "客戶；委託人",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 556,
+    "word": "many",
+    "type": "function_word",
+    "meaning": "許多；很多",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 557,
+    "word": "who",
+    "type": "function_word",
+    "meaning": "誰；關係代名詞",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 558,
+    "word": "feel",
+    "type": "content_word",
+    "meaning": "感覺；感受；觸摸",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 559,
+    "word": "sorry",
+    "type": "content_word",
+    "meaning": "對不起；遺憾；抱歉",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 560,
+    "word": "cancel",
+    "type": "content_word",
+    "meaning": "取消；撤銷；刪除",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 561,
+    "word": "appointment",
+    "type": "content_word",
+    "meaning": "約會；預約；任命",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 562,
+    "word": "everything",
+    "type": "content_word",
+    "meaning": "一切；所有事物",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 563,
+    "word": "within",
+    "type": "content_word",
+    "meaning": "在…之內；在…範圍內",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 564,
+    "word": "power",
+    "type": "content_word",
+    "meaning": "力量；電力；權力",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 565,
+    "word": "earliest",
+    "type": "content_word",
+    "meaning": "最早的；最初的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 566,
+    "word": "convenience",
+    "type": "content_word",
+    "meaning": "便利；方便",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 567,
+    "word": "risk",
+    "type": "content_word",
+    "meaning": "風險；危險；冒險",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 568,
+    "word": "trouble",
+    "type": "content_word",
+    "meaning": "麻煩；困難",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 569,
+    "word": "such",
+    "type": "function_word",
+    "meaning": "如此；這樣的",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 570,
+    "word": "short",
+    "type": "content_word",
+    "meaning": "短的；矮的；缺少的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 571,
+    "word": "notice",
+    "type": "content_word",
+    "meaning": "通知；注意；告示（慣用語：提前告知）",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 572,
+    "word": "monthly",
+    "type": "content_word",
+    "meaning": "每月的；按月的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 573,
+    "word": "rent",
+    "type": "content_word",
+    "meaning": "房租；租金",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 574,
+    "word": "occupants",
+    "type": "content_word",
+    "meaning": "居住者；佔用者",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 575,
+    "word": "irrespective",
+    "type": "content_word",
+    "meaning": "不管；不論（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 576,
+    "word": "despite",
+    "type": "content_word",
+    "meaning": "儘管；雖然",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 577,
+    "word": "according",
+    "type": "content_word",
+    "meaning": "根據；按照",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 578,
+    "word": "proportion",
+    "type": "content_word",
+    "meaning": "比例；比率；均衡",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 579,
+    "word": "animal",
+    "type": "content_word",
+    "meaning": "動物",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 580,
+    "word": "rights",
+    "type": "content_word",
+    "meaning": "權利",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 581,
+    "word": "groups",
+    "type": "content_word",
+    "meaning": "群體；組別",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 582,
+    "word": "opposed",
+    "type": "content_word",
+    "meaning": "反對的；對立的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 583,
+    "word": "beauty",
+    "type": "content_word",
+    "meaning": "美麗；美容",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 584,
+    "word": "products",
+    "type": "content_word",
+    "meaning": "產品；製品",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 585,
+    "word": "animals",
+    "type": "content_word",
+    "meaning": "動物（複數）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 586,
+    "word": "test",
+    "type": "content_word",
+    "meaning": "測試；考試；檢驗",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 587,
+    "word": "testing",
+    "type": "content_word",
+    "meaning": "測試；試驗（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 588,
+    "word": "tests",
+    "type": "content_word",
+    "meaning": "測試（複數）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 589,
+    "word": "number",
+    "type": "content_word",
+    "meaning": "數字；號碼；數量",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 590,
+    "word": "automobile",
+    "type": "content_word",
+    "meaning": "汽車；機動車",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 591,
+    "word": "agencies",
+    "type": "content_word",
+    "meaning": "機構；代理商",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 592,
+    "word": "located",
+    "type": "content_word",
+    "meaning": "位於；設立於",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 593,
+    "word": "lower",
+    "type": "content_word",
+    "meaning": "較低的；更低；降低（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 594,
+    "word": "level",
+    "type": "content_word",
+    "meaning": "層次；水平；程度",
+    "phonetic": null,
+    "part_of_speech": "n/adj"
+  },
+  {
+    "id": 595,
+    "word": "airport",
+    "type": "content_word",
+    "meaning": "機場；航空站",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 596,
+    "word": "renting",
+    "type": "content_word",
+    "meaning": "出租；租用",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 597,
+    "word": "rents",
+    "type": "content_word",
+    "meaning": "房租；租金（第三人稱）",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 598,
+    "word": "rental",
+    "type": "content_word",
+    "meaning": "租賃的；租金；租用（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 599,
+    "word": "rented",
+    "type": "content_word",
+    "meaning": "租用的；租借的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 600,
+    "word": "construction",
+    "type": "content_word",
+    "meaning": "建設；施工；建築業",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 601,
+    "word": "firms",
+    "type": "content_word",
+    "meaning": "公司；事務所",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 602,
+    "word": "ways",
+    "type": "content_word",
+    "meaning": "方法；方式；途徑",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 603,
+    "word": "order",
+    "type": "content_word",
+    "meaning": "命令；訂購；順序",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 604,
+    "word": "earn",
+    "type": "content_word",
+    "meaning": "賺取；獲得；掙得",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 605,
+    "word": "greater",
+    "type": "content_word",
+    "meaning": "較大的；更大的；更重要的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 606,
+    "word": "profit",
+    "type": "content_word",
+    "meaning": "利潤；獲利；好處",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 607,
+    "word": "corners",
+    "type": "content_word",
+    "meaning": "角落；捷徑",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 608,
+    "word": "down",
+    "type": "content_word",
+    "meaning": "向下；降低；沮喪",
+    "phonetic": null,
+    "part_of_speech": "adv/adj"
+  },
+  {
+    "id": 609,
+    "word": "avoided",
+    "type": "content_word",
+    "meaning": "避免（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 610,
+    "word": "divorce",
+    "type": "content_word",
+    "meaning": "離婚；分離",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 611,
+    "word": "talk",
+    "type": "content_word",
+    "meaning": "談話；演講；商議",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 612,
+    "word": "mentioning",
+    "type": "content_word",
+    "meaning": "提到；提及（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 613,
+    "word": "mention",
+    "type": "content_word",
+    "meaning": "提到；提及",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 614,
+    "word": "mentioned",
+    "type": "content_word",
+    "meaning": "已提及",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 615,
+    "word": "famous",
+    "type": "content_word",
+    "meaning": "著名的；知名的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 616,
+    "word": "scientist",
+    "type": "content_word",
+    "meaning": "科學家；研究員",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 617,
+    "word": "once",
+    "type": "content_word",
+    "meaning": "曾經；一旦；一次",
+    "phonetic": null,
+    "part_of_speech": "adv/conj"
+  },
+  {
+    "id": 618,
+    "word": "fabricated",
+    "type": "content_word",
+    "meaning": "捏造的；偽造的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 619,
+    "word": "credibility",
+    "type": "content_word",
+    "meaning": "可信度；公信力；可靠性（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 620,
+    "word": "credence",
+    "type": "content_word",
+    "meaning": "信任；相信；可信度",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 621,
+    "word": "credulity",
+    "type": "content_word",
+    "meaning": "輕信；容易受騙的特性",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 622,
+    "word": "credo",
+    "type": "content_word",
+    "meaning": "信條；信仰；原則",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 623,
+    "word": "nicole's",
+    "type": "content_word",
+    "meaning": "妮可的（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 624,
+    "word": "stolen",
+    "type": "content_word",
+    "meaning": "被偷的；竊取的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 625,
+    "word": "shocked",
+    "type": "content_word",
+    "meaning": "震驚的；受到衝擊的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 626,
+    "word": "adjustment",
+    "type": "content_word",
+    "meaning": "調整；適應；校準",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 627,
+    "word": "admission",
+    "type": "content_word",
+    "meaning": "入場；錄取；承認（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 628,
+    "word": "admittance",
+    "type": "content_word",
+    "meaning": "准許進入；進入許可",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 629,
+    "word": "adoption",
+    "type": "content_word",
+    "meaning": "採用；收養；採納",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 630,
+    "word": "public",
+    "type": "content_word",
+    "meaning": "公共的；公眾的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 631,
+    "word": "problem",
+    "type": "content_word",
+    "meaning": "問題；難題；困境",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 632,
+    "word": "litter",
+    "type": "content_word",
+    "meaning": "垃圾；亂丟；凌亂",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 633,
+    "word": "left",
+    "type": "content_word",
+    "meaning": "左；遺留；剩下的",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 634,
+    "word": "city's",
+    "type": "content_word",
+    "meaning": "城市的（所有格）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 635,
+    "word": "park",
+    "type": "content_word",
+    "meaning": "公園；停車",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 636,
+    "word": "total",
+    "type": "content_word",
+    "meaning": "總計；整體；完全的",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 637,
+    "word": "mess",
+    "type": "content_word",
+    "meaning": "凌亂；一團糟",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 638,
+    "word": "disbelief",
+    "type": "content_word",
+    "meaning": "不信；懷疑；難以置信",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 639,
+    "word": "dispute",
+    "type": "content_word",
+    "meaning": "爭議；糾紛",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 640,
+    "word": "fastidiousness",
+    "type": "content_word",
+    "meaning": "挑剔；過於講究；吹毛求疵",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 641,
+    "word": "indifference",
+    "type": "content_word",
+    "meaning": "冷漠；漠不關心；無所謂（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 642,
+    "word": "cars",
+    "type": "content_word",
+    "meaning": "汽車；車輛",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 643,
+    "word": "price",
+    "type": "content_word",
+    "meaning": "價格；代價；定價",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 644,
+    "word": "far",
+    "type": "content_word",
+    "meaning": "遠；距離；非常",
+    "phonetic": null,
+    "part_of_speech": "adv/adj"
+  },
+  {
+    "id": 645,
+    "word": "apart",
+    "type": "content_word",
+    "meaning": "分開；相隔",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 646,
+    "word": "terms",
+    "type": "content_word",
+    "meaning": "條件；術語；條款",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 647,
+    "word": "performance",
+    "type": "content_word",
+    "meaning": "表現；績效；演出",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 648,
+    "word": "communicative",
+    "type": "content_word",
+    "meaning": "溝通的；善於溝通的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 649,
+    "word": "compact",
+    "type": "content_word",
+    "meaning": "緊密的；小巧的；合約",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 650,
+    "word": "comparable",
+    "type": "content_word",
+    "meaning": "可比較的；相當的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 651,
+    "word": "compassionate",
+    "type": "content_word",
+    "meaning": "有同情心的；體恤的；憐憫的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 652,
+    "word": "business",
+    "type": "content_word",
+    "meaning": "商業；生意；事業",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 653,
+    "word": "succeed",
+    "type": "content_word",
+    "meaning": "成功；繼承",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 654,
+    "word": "without",
+    "type": "content_word",
+    "meaning": "沒有；缺少",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 655,
+    "word": "hard-working",
+    "type": "content_word",
+    "meaning": "勤勞的；努力工作的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 656,
+    "word": "employees",
+    "type": "content_word",
+    "meaning": "員工；僱員",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 657,
+    "word": "compatible",
+    "type": "content_word",
+    "meaning": "相容的；兼容的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 658,
+    "word": "competent",
+    "type": "content_word",
+    "meaning": "有能力的；稱職的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 659,
+    "word": "complacent",
+    "type": "content_word",
+    "meaning": "自滿的；安於現狀的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 660,
+    "word": "complimentary",
+    "type": "content_word",
+    "meaning": "免費的；讚美的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 661,
+    "word": "laboratory",
+    "type": "content_word",
+    "meaning": "實驗室；研究室",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 662,
+    "word": "when",
+    "type": "function_word",
+    "meaning": "當…時；何時",
+    "phonetic": null,
+    "part_of_speech": "conj"
+  },
+  {
+    "id": 663,
+    "word": "measuring",
+    "type": "content_word",
+    "meaning": "測量；衡量",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 664,
+    "word": "substances",
+    "type": "content_word",
+    "meaning": "物質；材料",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 665,
+    "word": "potential",
+    "type": "content_word",
+    "meaning": "潛在的；可能的；潛力",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 666,
+    "word": "peculiar",
+    "type": "content_word",
+    "meaning": "奇特的；獨特的；古怪的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 667,
+    "word": "precise",
+    "type": "content_word",
+    "meaning": "精確的；精密的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 668,
+    "word": "primary",
+    "type": "content_word",
+    "meaning": "主要的；初級的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 669,
+    "word": "setting",
+    "type": "content_word",
+    "meaning": "環境；背景；設定",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 670,
+    "word": "drinking",
+    "type": "content_word",
+    "meaning": "飲酒；喝水",
+    "phonetic": null,
+    "part_of_speech": "n/adj"
+  },
+  {
+    "id": 671,
+    "word": "age",
+    "type": "content_word",
+    "meaning": "年齡；時代",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 672,
+    "word": "18",
+    "type": "content_word",
+    "meaning": "十八",
+    "phonetic": null,
+    "part_of_speech": "num"
+  },
+  {
+    "id": 673,
+    "word": "self-control",
+    "type": "content_word",
+    "meaning": "自我克制；自律；自控能力",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 674,
+    "word": "judgement",
+    "type": "content_word",
+    "meaning": "判斷；裁決；評斷",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 675,
+    "word": "developed",
+    "type": "content_word",
+    "meaning": "發達的；已開發的；成熟的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 676,
+    "word": "rationale",
+    "type": "content_word",
+    "meaning": "理論根據；合理說明；原理（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 677,
+    "word": "recession",
+    "type": "content_word",
+    "meaning": "經濟衰退；不景氣",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 678,
+    "word": "retort",
+    "type": "content_word",
+    "meaning": "反駁；回嘴",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 679,
+    "word": "revulsion",
+    "type": "content_word",
+    "meaning": "厭惡；強烈反感；憎惡",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 680,
+    "word": "microscope",
+    "type": "content_word",
+    "meaning": "顯微鏡；放大鏡",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 681,
+    "word": "cell",
+    "type": "content_word",
+    "meaning": "細胞；牢房；電池",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 682,
+    "word": "large",
+    "type": "content_word",
+    "meaning": "大的；廣泛的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 683,
+    "word": "eyes",
+    "type": "content_word",
+    "meaning": "眼睛",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 684,
+    "word": "see",
+    "type": "content_word",
+    "meaning": "看；觀察；了解",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 685,
+    "word": "modify",
+    "type": "content_word",
+    "meaning": "修改；改變；修飾",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 686,
+    "word": "maintain",
+    "type": "content_word",
+    "meaning": "維持；保養；堅持",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 687,
+    "word": "mislead",
+    "type": "content_word",
+    "meaning": "誤導；欺騙",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 688,
+    "word": "magnify",
+    "type": "content_word",
+    "meaning": "放大；誇大（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 689,
+    "word": "found",
+    "type": "content_word",
+    "meaning": "發現（過去式）；建立",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 690,
+    "word": "after",
+    "type": "function_word",
+    "meaning": "在…之後；以後",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 691,
+    "word": "week-long",
+    "type": "content_word",
+    "meaning": "長達一週的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 692,
+    "word": "search",
+    "type": "content_word",
+    "meaning": "搜尋；搜查",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 693,
+    "word": "criminal",
+    "type": "content_word",
+    "meaning": "罪犯；刑事的；犯罪的",
+    "phonetic": null,
+    "part_of_speech": "n/adj"
+  },
+  {
+    "id": 694,
+    "word": "demanded",
+    "type": "content_word",
+    "meaning": "要求（過去式）；索取",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 695,
+    "word": "1",
+    "type": "content_word",
+    "meaning": "一；第一",
+    "phonetic": null,
+    "part_of_speech": "num"
+  },
+  {
+    "id": 696,
+    "word": "exchange",
+    "type": "content_word",
+    "meaning": "交換；兌換；交流",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 697,
+    "word": "invested",
+    "type": "content_word",
+    "meaning": "投資（過去式）；投入的",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 698,
+    "word": "defeated",
+    "type": "content_word",
+    "meaning": "擊敗（過去式）；落敗的",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 699,
+    "word": "performed",
+    "type": "content_word",
+    "meaning": "執行；表演（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 700,
+    "word": "kidnapped",
+    "type": "content_word",
+    "meaning": "綁架（過去式）；被綁架的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 701,
+    "word": "this",
+    "type": "function_word",
+    "meaning": "這個；此",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 702,
+    "word": "country's",
+    "type": "content_word",
+    "meaning": "國家的（所有格）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 703,
+    "word": "military",
+    "type": "content_word",
+    "meaning": "軍事的；軍隊",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 704,
+    "word": "near",
+    "type": "content_word",
+    "meaning": "接近；在…附近",
+    "phonetic": null,
+    "part_of_speech": "prep/adj"
+  },
+  {
+    "id": 705,
+    "word": "border",
+    "type": "content_word",
+    "meaning": "邊界；國境；邊緣",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 706,
+    "word": "raised",
+    "type": "content_word",
+    "meaning": "提高（過去式）；引起",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 707,
+    "word": "concerns",
+    "type": "content_word",
+    "meaning": "擔憂；關切；疑慮",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 708,
+    "word": "possible",
+    "type": "content_word",
+    "meaning": "可能的；潛在的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 709,
+    "word": "invasion",
+    "type": "content_word",
+    "meaning": "入侵；侵略",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 710,
+    "word": "claim",
+    "type": "content_word",
+    "meaning": "聲稱；主張；申請",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 711,
+    "word": "readiness",
+    "type": "content_word",
+    "meaning": "準備；就緒狀態",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 712,
+    "word": "armed",
+    "type": "content_word",
+    "meaning": "武裝的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 713,
+    "word": "forces",
+    "type": "content_word",
+    "meaning": "軍隊；力量",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 714,
+    "word": "outskirts",
+    "type": "content_word",
+    "meaning": "郊區；外圍",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 715,
+    "word": "wardrobes",
+    "type": "content_word",
+    "meaning": "衣櫃；衣物",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 716,
+    "word": "maneuvers",
+    "type": "content_word",
+    "meaning": "軍事演習；策略；操縱（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 717,
+    "word": "parameters",
+    "type": "content_word",
+    "meaning": "參數；範圍；界限",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 718,
+    "word": "doctor",
+    "type": "content_word",
+    "meaning": "醫生；博士",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 719,
+    "word": "patient's",
+    "type": "content_word",
+    "meaning": "患者的；病人的（所有格）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 720,
+    "word": "cancer",
+    "type": "content_word",
+    "meaning": "癌症；癌",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 721,
+    "word": "several",
+    "type": "content_word",
+    "meaning": "幾個；數個",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 722,
+    "word": "months",
+    "type": "content_word",
+    "meaning": "月份",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 723,
+    "word": "now",
+    "type": "function_word",
+    "meaning": "現在；目前",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 724,
+    "word": "patient",
+    "type": "content_word",
+    "meaning": "病人；患者；有耐心的",
+    "phonetic": null,
+    "part_of_speech": "n/adj"
+  },
+  {
+    "id": 725,
+    "word": "responding",
+    "type": "content_word",
+    "meaning": "回應；反應",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 726,
+    "word": "well",
+    "type": "content_word",
+    "meaning": "良好；好；水井",
+    "phonetic": null,
+    "part_of_speech": "adv/n"
+  },
+  {
+    "id": 727,
+    "word": "treating",
+    "type": "content_word",
+    "meaning": "治療；處理",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 728,
+    "word": "treated",
+    "type": "content_word",
+    "meaning": "治療（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 729,
+    "word": "treats",
+    "type": "content_word",
+    "meaning": "治療；款待（第三人稱）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 730,
+    "word": "applicants",
+    "type": "content_word",
+    "meaning": "申請者；應徵者",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 731,
+    "word": "joined",
+    "type": "content_word",
+    "meaning": "加入；連接（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 732,
+    "word": "job",
+    "type": "content_word",
+    "meaning": "工作；職業",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 733,
+    "word": "interview",
+    "type": "content_word",
+    "meaning": "面試；訪談",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 734,
+    "word": "candidates",
+    "type": "content_word",
+    "meaning": "候選人；應試者",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 735,
+    "word": "qualified",
+    "type": "content_word",
+    "meaning": "合格的；具備資格的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 736,
+    "word": "both",
+    "type": "function_word",
+    "meaning": "兩者；雙方；都",
+    "phonetic": null,
+    "part_of_speech": "det/pron"
+  },
+  {
+    "id": 737,
+    "word": "either",
+    "type": "function_word",
+    "meaning": "任一；任何一個",
+    "phonetic": null,
+    "part_of_speech": "det/pron"
+  },
+  {
+    "id": 738,
+    "word": "neither",
+    "type": "function_word",
+    "meaning": "兩者都不（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "det/pron"
+  },
+  {
+    "id": 739,
+    "word": "lots",
+    "type": "content_word",
+    "meaning": "很多；大量",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 740,
+    "word": "cover-ups",
+    "type": "content_word",
+    "meaning": "掩蓋；遮蔽；隱瞞",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 741,
+    "word": "involve",
+    "type": "content_word",
+    "meaning": "涉及；包含；使捲入",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 742,
+    "word": "fraud",
+    "type": "content_word",
+    "meaning": "詐欺；欺詐；騙局",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 743,
+    "word": "corruption",
+    "type": "content_word",
+    "meaning": "腐敗；貪污",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 744,
+    "word": "dell",
+    "type": "content_word",
+    "meaning": "戴爾（公司名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 745,
+    "word": "struggling",
+    "type": "content_word",
+    "meaning": "奮鬥；掙扎",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 746,
+    "word": "demands",
+    "type": "content_word",
+    "meaning": "需求；要求",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 747,
+    "word": "keep",
+    "type": "content_word",
+    "meaning": "保持；保留；繼續",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 748,
+    "word": "keys",
+    "type": "content_word",
+    "meaning": "鑰匙；關鍵",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 749,
+    "word": "happier",
+    "type": "content_word",
+    "meaning": "更快樂的；更高興的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 750,
+    "word": "marriage",
+    "type": "content_word",
+    "meaning": "婚姻；婚禮；結合",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 751,
+    "word": "include",
+    "type": "content_word",
+    "meaning": "包含；包括；納入",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 752,
+    "word": "change",
+    "type": "content_word",
+    "meaning": "改變；變化；零錢",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 753,
+    "word": "spouse",
+    "type": "content_word",
+    "meaning": "配偶；伴侶",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 754,
+    "word": "demand",
+    "type": "content_word",
+    "meaning": "需求；要求；強烈需要",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 755,
+    "word": "intriguing",
+    "type": "content_word",
+    "meaning": "引人入勝的；令人著迷的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 756,
+    "word": "travel",
+    "type": "content_word",
+    "meaning": "旅行；旅遊",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 757,
+    "word": "foreign",
+    "type": "content_word",
+    "meaning": "外國的；海外的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 758,
+    "word": "lands",
+    "type": "content_word",
+    "meaning": "土地；陸地；著陸",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 759,
+    "word": "cultures",
+    "type": "content_word",
+    "meaning": "文化",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 760,
+    "word": "whose",
+    "type": "content_word",
+    "meaning": "誰的；哪個的（關係代名詞）",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 761,
+    "word": "questions",
+    "type": "content_word",
+    "meaning": "問題；疑問",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 762,
+    "word": "hesitate",
+    "type": "content_word",
+    "meaning": "猶豫；遲疑；顧慮",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 763,
+    "word": "contact",
+    "type": "content_word",
+    "meaning": "聯繫；接觸；連絡",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 764,
+    "word": "zoey",
+    "type": "content_word",
+    "meaning": "柔伊（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 765,
+    "word": "moved",
+    "type": "content_word",
+    "meaning": "移動；感動（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 766,
+    "word": "york",
+    "type": "content_word",
+    "meaning": "約克（地名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 767,
+    "word": "17",
+    "type": "content_word",
+    "meaning": "十七",
+    "phonetic": null,
+    "part_of_speech": "num"
+  },
+  {
+    "id": 768,
+    "word": "family",
+    "type": "content_word",
+    "meaning": "家庭；家族；家人",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 769,
+    "word": "louisiana",
+    "type": "content_word",
+    "meaning": "路易西安納州（地名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 770,
+    "word": "aside",
+    "type": "content_word",
+    "meaning": "在一旁；暫且不提",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 771,
+    "word": "leaving",
+    "type": "content_word",
+    "meaning": "離開；遺留",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 772,
+    "word": "behind",
+    "type": "content_word",
+    "meaning": "在後面；遺留；落後（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adv/prep"
+  },
+  {
+    "id": 773,
+    "word": "leave",
+    "type": "content_word",
+    "meaning": "離開；遺留；假期",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 774,
+    "word": "something",
+    "type": "content_word",
+    "meaning": "某事；某物；有些什麼",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 775,
+    "word": "say",
+    "type": "content_word",
+    "meaning": "說；說話；表示",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 776,
+    "word": "notorious",
+    "type": "content_word",
+    "meaning": "惡名昭彰的；聲名狼藉的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 777,
+    "word": "behavior",
+    "type": "content_word",
+    "meaning": "行為；舉止；態度",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 778,
+    "word": "use",
+    "type": "content_word",
+    "meaning": "使用；用途；利用",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 779,
+    "word": "complain",
+    "type": "content_word",
+    "meaning": "抱怨；投訴；申訴",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 780,
+    "word": "enjoy",
+    "type": "content_word",
+    "meaning": "享受；喜歡",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 781,
+    "word": "yourself",
+    "type": "content_word",
+    "meaning": "你自己；親自",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 782,
+    "word": "like",
+    "type": "content_word",
+    "meaning": "像；喜歡；類似",
+    "phonetic": null,
+    "part_of_speech": "prep/v"
+  },
+  {
+    "id": 783,
+    "word": "face",
+    "type": "content_word",
+    "meaning": "面對；臉；表面",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 784,
+    "word": "entering",
+    "type": "content_word",
+    "meaning": "進入；進場",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 785,
+    "word": "concert",
+    "type": "content_word",
+    "meaning": "音樂會；演唱會",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 786,
+    "word": "hall",
+    "type": "content_word",
+    "meaning": "大廳；走廊；會館",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 787,
+    "word": "noticed",
+    "type": "content_word",
+    "meaning": "注意到；察覺（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 788,
+    "word": "refreshments",
+    "type": "content_word",
+    "meaning": "茶點；輕食；飲料",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 789,
+    "word": "served",
+    "type": "content_word",
+    "meaning": "供應；服務（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 790,
+    "word": "arrogant",
+    "type": "content_word",
+    "meaning": "傲慢的；自大的；高傲的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 791,
+    "word": "sees",
+    "type": "content_word",
+    "meaning": "看到（第三人稱）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 792,
+    "word": "truly",
+    "type": "content_word",
+    "meaning": "真正地；確實地",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 793,
+    "word": "appreciate",
+    "type": "content_word",
+    "meaning": "感謝；欣賞；體會",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 794,
+    "word": "natural",
+    "type": "content_word",
+    "meaning": "自然的；天然的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 795,
+    "word": "though",
+    "type": "function_word",
+    "meaning": "雖然；儘管",
+    "phonetic": null,
+    "part_of_speech": "conj"
+  },
+  {
+    "id": 796,
+    "word": "abby",
+    "type": "content_word",
+    "meaning": "艾比（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 797,
+    "word": "seem",
+    "type": "content_word",
+    "meaning": "似乎；看起來",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 798,
+    "word": "simple",
+    "type": "content_word",
+    "meaning": "簡單的；樸素的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 799,
+    "word": "meet",
+    "type": "content_word",
+    "meaning": "見面；遇見；符合（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 800,
+    "word": "there's",
+    "type": "content_word",
+    "meaning": "那裡有；有（縮寫）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 801,
+    "word": "meets",
+    "type": "content_word",
+    "meaning": "遇見；符合（第三人稱）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 802,
+    "word": "eye",
+    "type": "content_word",
+    "meaning": "眼睛；視線；注意",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 803,
+    "word": "yet",
+    "type": "content_word",
+    "meaning": "仍然；然而；已經（否定）",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 804,
+    "word": "restaurant",
+    "type": "content_word",
+    "meaning": "餐廳；飯館",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 805,
+    "word": "managed",
+    "type": "content_word",
+    "meaning": "設法做到；管理（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 806,
+    "word": "survive",
+    "type": "content_word",
+    "meaning": "倖存；生存；度過",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 807,
+    "word": "pandemic",
+    "type": "content_word",
+    "meaning": "全球大流行病；大流行（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 808,
+    "word": "way",
+    "type": "content_word",
+    "meaning": "方式；道路；途徑",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 809,
+    "word": "another",
+    "type": "content_word",
+    "meaning": "另一個；其他的",
+    "phonetic": null,
+    "part_of_speech": "det/pron"
+  },
+  {
+    "id": 810,
+    "word": "means",
+    "type": "content_word",
+    "meaning": "方法；手段；意味著",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 811,
+    "word": "son",
+    "type": "content_word",
+    "meaning": "兒子",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 812,
+    "word": "doesn't",
+    "type": "content_word",
+    "meaning": "不（第三人稱縮寫）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 813,
+    "word": "mind",
+    "type": "content_word",
+    "meaning": "介意；注意；心智",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 814,
+    "word": "fruit",
+    "type": "content_word",
+    "meaning": "水果；成果",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 815,
+    "word": "vegetables",
+    "type": "content_word",
+    "meaning": "蔬菜",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 816,
+    "word": "whole",
+    "type": "content_word",
+    "meaning": "整個；全部；完整的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 817,
+    "word": "story",
+    "type": "content_word",
+    "meaning": "故事；敘述；報導",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 818,
+    "word": "eats",
+    "type": "content_word",
+    "meaning": "吃（第三人稱）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 819,
+    "word": "eat",
+    "type": "content_word",
+    "meaning": "吃；進食",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 820,
+    "word": "tyler",
+    "type": "content_word",
+    "meaning": "泰勒（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 821,
+    "word": "intelligent",
+    "type": "content_word",
+    "meaning": "聰明的；有才智的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 822,
+    "word": "brother",
+    "type": "content_word",
+    "meaning": "兄弟",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 823,
+    "word": "stupid",
+    "type": "content_word",
+    "meaning": "愚蠢的；傻的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 824,
+    "word": "smart",
+    "type": "content_word",
+    "meaning": "聰明的；機智的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 825,
+    "word": "sharper",
+    "type": "content_word",
+    "meaning": "更銳利的；更敏銳的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 826,
+    "word": "wide-eyed",
+    "type": "content_word",
+    "meaning": "眼睛睜大的；天真的；驚訝的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 827,
+    "word": "those",
+    "type": "function_word",
+    "meaning": "那些",
+    "phonetic": null,
+    "part_of_speech": "det"
+  },
+  {
+    "id": 828,
+    "word": "full",
+    "type": "content_word",
+    "meaning": "完整的；充滿的；飽的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 829,
+    "word": "lips",
+    "type": "content_word",
+    "meaning": "嘴唇",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 830,
+    "word": "reminded",
+    "type": "content_word",
+    "meaning": "使想起；提醒（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 831,
+    "word": "fairytale",
+    "type": "content_word",
+    "meaning": "童話故事；神話",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 832,
+    "word": "princess",
+    "type": "content_word",
+    "meaning": "公主；王妃",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 833,
+    "word": "temporary",
+    "type": "content_word",
+    "meaning": "暫時的；臨時的；短暫的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 834,
+    "word": "innocent",
+    "type": "content_word",
+    "meaning": "無辜的；天真的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 835,
+    "word": "gradual",
+    "type": "content_word",
+    "meaning": "漸進的；逐漸的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 836,
+    "word": "previous",
+    "type": "content_word",
+    "meaning": "前一個的；先前的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 837,
+    "word": "experts",
+    "type": "content_word",
+    "meaning": "專家；內行",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 838,
+    "word": "even",
+    "type": "function_word",
+    "meaning": "甚至；即使；連",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 839,
+    "word": "exercise",
+    "type": "content_word",
+    "meaning": "運動；鍛鍊；練習",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 840,
+    "word": "better",
+    "type": "content_word",
+    "meaning": "更好；好轉",
+    "phonetic": null,
+    "part_of_speech": "adv/adj"
+  },
+  {
+    "id": 841,
+    "word": "none",
+    "type": "content_word",
+    "meaning": "沒有；無",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 842,
+    "word": "inheriting",
+    "type": "content_word",
+    "meaning": "繼承",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 843,
+    "word": "surging",
+    "type": "content_word",
+    "meaning": "急遽上升；湧現",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 844,
+    "word": "preaching",
+    "type": "content_word",
+    "meaning": "說教；布道（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 845,
+    "word": "disposing",
+    "type": "content_word",
+    "meaning": "處置；處理",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 846,
+    "word": "compensation",
+    "type": "content_word",
+    "meaning": "賠償；補償；薪資（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 847,
+    "word": "bill",
+    "type": "content_word",
+    "meaning": "帳單；法案；紙幣",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 848,
+    "word": "offers",
+    "type": "content_word",
+    "meaning": "提供；提出",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 849,
+    "word": "miners",
+    "type": "content_word",
+    "meaning": "礦工",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 850,
+    "word": "100,000",
+    "type": "content_word",
+    "meaning": "十萬",
+    "phonetic": null,
+    "part_of_speech": "num"
+  },
+  {
+    "id": 851,
+    "word": "apiece",
+    "type": "content_word",
+    "meaning": "每人；各；每個",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 852,
+    "word": "survivors",
+    "type": "content_word",
+    "meaning": "倖存者；生還者（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 853,
+    "word": "knights",
+    "type": "content_word",
+    "meaning": "騎士",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 854,
+    "word": "creators",
+    "type": "content_word",
+    "meaning": "創作者；創立者",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 855,
+    "word": "outlines",
+    "type": "content_word",
+    "meaning": "概述；輪廓",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 856,
+    "word": "african",
+    "type": "content_word",
+    "meaning": "非洲的；非洲人",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 857,
+    "word": "languages",
+    "type": "content_word",
+    "meaning": "語言",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 858,
+    "word": "close",
+    "type": "content_word",
+    "meaning": "接近；關閉；緊密的",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 859,
+    "word": "sounds",
+    "type": "content_word",
+    "meaning": "聲音；聽起來",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 860,
+    "word": "letters",
+    "type": "content_word",
+    "meaning": "字母；信件",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 861,
+    "word": "poultry",
+    "type": "content_word",
+    "meaning": "家禽；禽類",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 862,
+    "word": "interpretation",
+    "type": "content_word",
+    "meaning": "解釋；詮釋；理解（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 863,
+    "word": "reminder",
+    "type": "content_word",
+    "meaning": "提醒；提示；備忘錄",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 864,
+    "word": "correspondence",
+    "type": "content_word",
+    "meaning": "通信；對應；書信往來（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 865,
+    "word": "difficulty",
+    "type": "content_word",
+    "meaning": "困難；難題；麻煩",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 866,
+    "word": "turned",
+    "type": "content_word",
+    "meaning": "轉向；變成（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 867,
+    "word": "eyelids",
+    "type": "content_word",
+    "meaning": "眼皮；眼瞼",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 868,
+    "word": "again",
+    "type": "content_word",
+    "meaning": "再次；又；重新",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 869,
+    "word": "neck",
+    "type": "content_word",
+    "meaning": "脖子；頸部",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 870,
+    "word": "blushed",
+    "type": "content_word",
+    "meaning": "臉紅（過去式）（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 871,
+    "word": "emerged",
+    "type": "content_word",
+    "meaning": "出現；冒出（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 872,
+    "word": "intended",
+    "type": "content_word",
+    "meaning": "預定的；計畫的；故意的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 873,
+    "word": "consulted",
+    "type": "content_word",
+    "meaning": "諮詢；查閱（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 874,
+    "word": "strange",
+    "type": "content_word",
+    "meaning": "奇怪的；陌生的；異常的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 875,
+    "word": "lights",
+    "type": "content_word",
+    "meaning": "燈光；亮光",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 876,
+    "word": "sky",
+    "type": "content_word",
+    "meaning": "天空；天際",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 877,
+    "word": "proof",
+    "type": "content_word",
+    "meaning": "證明；保護；防護",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 878,
+    "word": "prefer",
+    "type": "content_word",
+    "meaning": "偏好；寧願（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 879,
+    "word": "explain",
+    "type": "content_word",
+    "meaning": "解釋；說明；闡述（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 880,
+    "word": "tom",
+    "type": "content_word",
+    "meaning": "湯姆（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 881,
+    "word": "seemed",
+    "type": "content_word",
+    "meaning": "似乎；看起來（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 882,
+    "word": "polite",
+    "type": "content_word",
+    "meaning": "有禮貌的；禮貌的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 883,
+    "word": "manner",
+    "type": "content_word",
+    "meaning": "方式；舉止；態度",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 884,
+    "word": "distinctly",
+    "type": "content_word",
+    "meaning": "明顯地；清晰地",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 885,
+    "word": "florid",
+    "type": "content_word",
+    "meaning": "過分裝飾的；浮誇的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 886,
+    "word": "frigid",
+    "type": "content_word",
+    "meaning": "極度寒冷的；冷淡的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 887,
+    "word": "fluid",
+    "type": "content_word",
+    "meaning": "流動的；液體；靈活的",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 888,
+    "word": "fetid",
+    "type": "content_word",
+    "meaning": "臭的；惡臭的；發出臭味的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 889,
+    "word": "under",
+    "type": "content_word",
+    "meaning": "在…下面；低於",
+    "phonetic": null,
+    "part_of_speech": "prep"
+  },
+  {
+    "id": 890,
+    "word": "international",
+    "type": "content_word",
+    "meaning": "國際的；跨國的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 891,
+    "word": "humanitarian",
+    "type": "content_word",
+    "meaning": "人道主義的；慈善的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 892,
+    "word": "law",
+    "type": "content_word",
+    "meaning": "法律；規定；定律",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 893,
+    "word": "member",
+    "type": "content_word",
+    "meaning": "成員；會員",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 894,
+    "word": "civilian",
+    "type": "content_word",
+    "meaning": "平民；老百姓；非軍人（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 895,
+    "word": "colleague",
+    "type": "content_word",
+    "meaning": "同事；同僚",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 896,
+    "word": "council",
+    "type": "content_word",
+    "meaning": "議會；委員會；理事會",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 897,
+    "word": "vessel",
+    "type": "content_word",
+    "meaning": "船；容器；血管",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 898,
+    "word": "showcases",
+    "type": "content_word",
+    "meaning": "展示；呈現",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 899,
+    "word": "impeccable",
+    "type": "content_word",
+    "meaning": "無瑕疵的；完美的；無可挑剔的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 900,
+    "word": "british",
+    "type": "content_word",
+    "meaning": "英國的；英式的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 901,
+    "word": "craftsmanship",
+    "type": "content_word",
+    "meaning": "工藝；手藝；精良技術",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 902,
+    "word": "vast",
+    "type": "content_word",
+    "meaning": "廣大的；巨大的；無邊的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 903,
+    "word": "teak",
+    "type": "content_word",
+    "meaning": "柚木",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 904,
+    "word": "deck",
+    "type": "content_word",
+    "meaning": "甲板；露台；一副牌",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 905,
+    "word": "gleaming",
+    "type": "content_word",
+    "meaning": "閃閃發亮的；光潔的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 906,
+    "word": "stainless-steel",
+    "type": "content_word",
+    "meaning": "不鏽鋼的；不鏽鋼",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 907,
+    "word": "rails",
+    "type": "content_word",
+    "meaning": "欄杆；鐵軌",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 908,
+    "word": "edible",
+    "type": "content_word",
+    "meaning": "可食用的；可以吃的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 909,
+    "word": "captive",
+    "type": "content_word",
+    "meaning": "被俘的；囚禁的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 910,
+    "word": "renowned",
+    "type": "content_word",
+    "meaning": "著名的；聞名的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 911,
+    "word": "mournful",
+    "type": "content_word",
+    "meaning": "悲傷的；哀悼的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 912,
+    "word": "walking",
+    "type": "content_word",
+    "meaning": "步行；走路",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 913,
+    "word": "along",
+    "type": "content_word",
+    "meaning": "沿著；一起",
+    "phonetic": null,
+    "part_of_speech": "prep/adv"
+  },
+  {
+    "id": 914,
+    "word": "side",
+    "type": "content_word",
+    "meaning": "側面；一旁",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 915,
+    "word": "street",
+    "type": "content_word",
+    "meaning": "街道；馬路",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 916,
+    "word": "youths",
+    "type": "content_word",
+    "meaning": "年輕人；青少年",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 917,
+    "word": "boycotted",
+    "type": "content_word",
+    "meaning": "抵制；杯葛（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 918,
+    "word": "conveyed",
+    "type": "content_word",
+    "meaning": "傳達；運輸（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 919,
+    "word": "looped",
+    "type": "content_word",
+    "meaning": "形成環狀；套住（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 920,
+    "word": "mugged",
+    "type": "content_word",
+    "meaning": "搶劫；遭到搶劫（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 921,
+    "word": "cases",
+    "type": "content_word",
+    "meaning": "案例；情況；箱子",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 922,
+    "word": "rabbits",
+    "type": "content_word",
+    "meaning": "兔子",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 923,
+    "word": "themselves",
+    "type": "content_word",
+    "meaning": "他們自己；本身",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 924,
+    "word": "owners",
+    "type": "content_word",
+    "meaning": "擁有者；主人",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 925,
+    "word": "cleanly",
+    "type": "content_word",
+    "meaning": "乾淨地；整齊地",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 926,
+    "word": "cleanliness",
+    "type": "content_word",
+    "meaning": "清潔；整潔；衛生",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 927,
+    "word": "clean",
+    "type": "content_word",
+    "meaning": "乾淨的；清潔（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 928,
+    "word": "starting",
+    "type": "content_word",
+    "meaning": "開始；著手",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 929,
+    "word": "form",
+    "type": "content_word",
+    "meaning": "表格；形式；填寫",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 930,
+    "word": "fill",
+    "type": "content_word",
+    "meaning": "填充；填寫；裝滿",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 931,
+    "word": "fit",
+    "type": "content_word",
+    "meaning": "適合；健康；符合",
+    "phonetic": null,
+    "part_of_speech": "v/adj"
+  },
+  {
+    "id": 932,
+    "word": "cities",
+    "type": "content_word",
+    "meaning": "城市",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 933,
+    "word": "taiwan",
+    "type": "content_word",
+    "meaning": "台灣",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 934,
+    "word": "taipei",
+    "type": "content_word",
+    "meaning": "台北",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 935,
+    "word": "taichung",
+    "type": "content_word",
+    "meaning": "台中",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 936,
+    "word": "tainan",
+    "type": "content_word",
+    "meaning": "台南",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 937,
+    "word": "others",
+    "type": "content_word",
+    "meaning": "其他人；其他的",
+    "phonetic": null,
+    "part_of_speech": "pron"
+  },
+  {
+    "id": 938,
+    "word": "kevin",
+    "type": "content_word",
+    "meaning": "凱文（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 939,
+    "word": "said",
+    "type": "content_word",
+    "meaning": "說（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 940,
+    "word": "club",
+    "type": "content_word",
+    "meaning": "俱樂部；夜店",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 941,
+    "word": "free",
+    "type": "content_word",
+    "meaning": "免費的；自由的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 942,
+    "word": "wear",
+    "type": "content_word",
+    "meaning": "穿；戴；磨損",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 943,
+    "word": "red",
+    "type": "content_word",
+    "meaning": "紅色的；紅色",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 944,
+    "word": "taking",
+    "type": "content_word",
+    "meaning": "拿；服用",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 945,
+    "word": "stone",
+    "type": "content_word",
+    "meaning": "石頭；石材",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 946,
+    "word": "grain",
+    "type": "content_word",
+    "meaning": "一粒；少許；穀粒",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 947,
+    "word": "salt",
+    "type": "content_word",
+    "meaning": "鹽；食鹽",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 948,
+    "word": "flying",
+    "type": "content_word",
+    "meaning": "飛行；飛揚",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 949,
+    "word": "colors",
+    "type": "content_word",
+    "meaning": "顏色；旗幟",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 950,
+    "word": "month",
+    "type": "content_word",
+    "meaning": "月；月份",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 951,
+    "word": "range",
+    "type": "content_word",
+    "meaning": "範圍；領域；山脈",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 952,
+    "word": "tasks",
+    "type": "content_word",
+    "meaning": "任務；工作",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 953,
+    "word": "challenges",
+    "type": "content_word",
+    "meaning": "挑戰；困難",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 954,
+    "word": "turn",
+    "type": "content_word",
+    "meaning": "轉；變；輪次",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 955,
+    "word": "difficult",
+    "type": "content_word",
+    "meaning": "困難的；棘手的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 956,
+    "word": "anticipated",
+    "type": "content_word",
+    "meaning": "預期的；預料到的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 957,
+    "word": "expose",
+    "type": "content_word",
+    "meaning": "揭露；暴露；接觸",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 958,
+    "word": "exposed",
+    "type": "content_word",
+    "meaning": "暴露的；接觸到的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 959,
+    "word": "exposing",
+    "type": "content_word",
+    "meaning": "揭露；暴露",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 960,
+    "word": "farmhouse",
+    "type": "content_word",
+    "meaning": "農舍；農莊",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 961,
+    "word": "stayed",
+    "type": "content_word",
+    "meaning": "停留；留宿（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 962,
+    "word": "completely",
+    "type": "content_word",
+    "meaning": "完全地；徹底地",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 963,
+    "word": "beaten",
+    "type": "content_word",
+    "meaning": "被打敗的；踩踏過的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 964,
+    "word": "track",
+    "type": "content_word",
+    "meaning": "小路；軌道；追蹤",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 965,
+    "word": "well-worn",
+    "type": "content_word",
+    "meaning": "磨損的；老套的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 966,
+    "word": "necessary",
+    "type": "content_word",
+    "meaning": "必要的；必需的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 967,
+    "word": "steps",
+    "type": "content_word",
+    "meaning": "步驟；步伐；台階",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 968,
+    "word": "amend",
+    "type": "content_word",
+    "meaning": "修訂；修正；改正",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 969,
+    "word": "laws",
+    "type": "content_word",
+    "meaning": "法律；法規",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 970,
+    "word": "funds",
+    "type": "content_word",
+    "meaning": "資金；基金",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 971,
+    "word": "report",
+    "type": "content_word",
+    "meaning": "報告；報導",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 972,
+    "word": "resources",
+    "type": "content_word",
+    "meaning": "資源；資產",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 973,
+    "word": "devoted",
+    "type": "content_word",
+    "meaning": "奉獻的；忠誠的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 974,
+    "word": "four-year-olds",
+    "type": "content_word",
+    "meaning": "四歲的人；四歲兒童",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 975,
+    "word": "recommends",
+    "type": "content_word",
+    "meaning": "推薦；建議（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 976,
+    "word": "suggests",
+    "type": "content_word",
+    "meaning": "建議；提示",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 977,
+    "word": "indicates",
+    "type": "content_word",
+    "meaning": "指示；表明",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 978,
+    "word": "followed",
+    "type": "content_word",
+    "meaning": "跟隨；遵從（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 979,
+    "word": "room",
+    "type": "content_word",
+    "meaning": "房間；空間；餘地",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 980,
+    "word": "made",
+    "type": "content_word",
+    "meaning": "製作（過去式）；使得",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 981,
+    "word": "sure",
+    "type": "content_word",
+    "meaning": "確定的；肯定的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 982,
+    "word": "safely",
+    "type": "content_word",
+    "meaning": "安全地；安然地",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 983,
+    "word": "laying",
+    "type": "content_word",
+    "meaning": "放置；鋪設",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 984,
+    "word": "lying",
+    "type": "content_word",
+    "meaning": "躺；說謊（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 985,
+    "word": "lie",
+    "type": "content_word",
+    "meaning": "躺；謊言；撒謊",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 986,
+    "word": "lay",
+    "type": "content_word",
+    "meaning": "放置；躺（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 987,
+    "word": "antonin",
+    "type": "content_word",
+    "meaning": "安東寧（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 988,
+    "word": "dvorak",
+    "type": "content_word",
+    "meaning": "德弗扎克（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 989,
+    "word": "major",
+    "type": "content_word",
+    "meaning": "主要的；重要的；少校",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 990,
+    "word": "composer",
+    "type": "content_word",
+    "meaning": "作曲家；作曲者",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 991,
+    "word": "celebrated",
+    "type": "content_word",
+    "meaning": "著名的；慶祝（過去式）",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 992,
+    "word": "fiftieth",
+    "type": "content_word",
+    "meaning": "第五十",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 993,
+    "word": "birthday",
+    "type": "content_word",
+    "meaning": "生日；誕生日",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 994,
+    "word": "1893",
+    "type": "content_word",
+    "meaning": "一八九三年（年份）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 995,
+    "word": "violence",
+    "type": "content_word",
+    "meaning": "暴力；暴行",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 996,
+    "word": "achieving",
+    "type": "content_word",
+    "meaning": "達成；獲得",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 997,
+    "word": "racial",
+    "type": "content_word",
+    "meaning": "種族的；民族的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 998,
+    "word": "justice",
+    "type": "content_word",
+    "meaning": "正義；公平；司法",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 999,
+    "word": "impractical",
+    "type": "content_word",
+    "meaning": "不切實際的；不現實的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1000,
+    "word": "descending",
+    "type": "content_word",
+    "meaning": "下降的；向下的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1001,
+    "word": "ending",
+    "type": "content_word",
+    "meaning": "結局；結束",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1002,
+    "word": "destruction",
+    "type": "content_word",
+    "meaning": "破壞；摧毀；毀滅",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1003,
+    "word": "force",
+    "type": "content_word",
+    "meaning": "力量；強迫；武力",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 1004,
+    "word": "legacy",
+    "type": "content_word",
+    "meaning": "遺產；遺留；傳承",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1005,
+    "word": "spiral",
+    "type": "content_word",
+    "meaning": "螺旋；盤旋；惡性循環（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 1006,
+    "word": "boat",
+    "type": "content_word",
+    "meaning": "船；小艇",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1007,
+    "word": "however",
+    "type": "function_word",
+    "meaning": "然而；不過；但是",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 1008,
+    "word": "logical",
+    "type": "content_word",
+    "meaning": "合乎邏輯的；理性的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1009,
+    "word": "explanation",
+    "type": "content_word",
+    "meaning": "解釋；說明；理由",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1010,
+    "word": "might",
+    "type": "function_word",
+    "meaning": "可能；也許；力量（助動詞）",
+    "phonetic": null,
+    "part_of_speech": "modal"
+  },
+  {
+    "id": 1011,
+    "word": "decision",
+    "type": "content_word",
+    "meaning": "決定；決策；裁決",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1012,
+    "word": "simply",
+    "type": "content_word",
+    "meaning": "簡單地；只是；僅僅",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 1013,
+    "word": "customers",
+    "type": "content_word",
+    "meaning": "顧客；客戶",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1014,
+    "word": "flux",
+    "type": "content_word",
+    "meaning": "變動；流動；不穩定（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1015,
+    "word": "flax",
+    "type": "content_word",
+    "meaning": "亞麻；亞麻布",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1016,
+    "word": "fly",
+    "type": "content_word",
+    "meaning": "飛行；飛翔；成功運作（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 1017,
+    "word": "kathy",
+    "type": "content_word",
+    "meaning": "凱西（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1018,
+    "word": "resign",
+    "type": "content_word",
+    "meaning": "辭職；放棄；接受",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1019,
+    "word": "managing",
+    "type": "content_word",
+    "meaning": "管理；經營",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1020,
+    "word": "project",
+    "type": "content_word",
+    "meaning": "計畫；方案；投射",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 1021,
+    "word": "hotel",
+    "type": "content_word",
+    "meaning": "飯店；旅館",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1022,
+    "word": "50",
+    "type": "content_word",
+    "meaning": "五十",
+    "phonetic": null,
+    "part_of_speech": "num"
+  },
+  {
+    "id": 1023,
+    "word": "years",
+    "type": "content_word",
+    "meaning": "年；年份",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1024,
+    "word": "really",
+    "type": "content_word",
+    "meaning": "真的；非常；實際上",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 1025,
+    "word": "furniture",
+    "type": "content_word",
+    "meaning": "家具；傢俱",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1026,
+    "word": "tear",
+    "type": "content_word",
+    "meaning": "眼淚；撕裂；磨損（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 1027,
+    "word": "here",
+    "type": "function_word",
+    "meaning": "在這裡；這裡",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 1028,
+    "word": "ins",
+    "type": "content_word",
+    "meaning": "途徑；進路；細節",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1029,
+    "word": "outs",
+    "type": "content_word",
+    "meaning": "出路；細節；外側",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1030,
+    "word": "father",
+    "type": "content_word",
+    "meaning": "父親；爸爸",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1031,
+    "word": "loves",
+    "type": "content_word",
+    "meaning": "愛；喜愛（第三人稱）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1032,
+    "word": "reading",
+    "type": "content_word",
+    "meaning": "閱讀；讀書",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1033,
+    "word": "also",
+    "type": "function_word",
+    "meaning": "也；同樣；還有",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 1034,
+    "word": "enjoys",
+    "type": "content_word",
+    "meaning": "享受；喜歡（第三人稱）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1035,
+    "word": "creating",
+    "type": "content_word",
+    "meaning": "創造；製作",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1036,
+    "word": "ideas",
+    "type": "content_word",
+    "meaning": "想法；主意；概念",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1037,
+    "word": "books",
+    "type": "content_word",
+    "meaning": "書籍",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1038,
+    "word": "movies",
+    "type": "content_word",
+    "meaning": "電影；影片",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1039,
+    "word": "calling",
+    "type": "content_word",
+    "meaning": "呼叫；召集",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1040,
+    "word": "colliding",
+    "type": "content_word",
+    "meaning": "碰撞；衝突",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1041,
+    "word": "conjuring",
+    "type": "content_word",
+    "meaning": "召喚；想像；創作（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1042,
+    "word": "coming",
+    "type": "content_word",
+    "meaning": "到來；即將到來",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1043,
+    "word": "disaster",
+    "type": "content_word",
+    "meaning": "災難；禍事；嚴重失敗（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1044,
+    "word": "fund",
+    "type": "content_word",
+    "meaning": "基金；資金；資助",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1045,
+    "word": "disagree",
+    "type": "content_word",
+    "meaning": "不同意；不贊成",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1046,
+    "word": "inward",
+    "type": "content_word",
+    "meaning": "向內；內部的",
+    "phonetic": null,
+    "part_of_speech": "adv/adj"
+  },
+  {
+    "id": 1047,
+    "word": "backwards",
+    "type": "content_word",
+    "meaning": "向後；反向；落後地",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 1048,
+    "word": "forward",
+    "type": "content_word",
+    "meaning": "向前；積極進取；轉寄",
+    "phonetic": null,
+    "part_of_speech": "adv/adj"
+  },
+  {
+    "id": 1049,
+    "word": "ceo",
+    "type": "content_word",
+    "meaning": "首席執行長；執行長",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1050,
+    "word": "refused",
+    "type": "content_word",
+    "meaning": "拒絕（過去式）；不接受",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1051,
+    "word": "secret",
+    "type": "content_word",
+    "meaning": "秘密；機密；私下的",
+    "phonetic": null,
+    "part_of_speech": "n/adj"
+  },
+  {
+    "id": 1052,
+    "word": "deals",
+    "type": "content_word",
+    "meaning": "交易；協議",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1053,
+    "word": "acquire",
+    "type": "content_word",
+    "meaning": "獲得；取得；習得",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1054,
+    "word": "illegal",
+    "type": "content_word",
+    "meaning": "非法的；違法的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1055,
+    "word": "facility",
+    "type": "content_word",
+    "meaning": "設施；便利；機構",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1056,
+    "word": "oversaw",
+    "type": "content_word",
+    "meaning": "監督；監管（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1057,
+    "word": "suppose",
+    "type": "content_word",
+    "meaning": "假設；猜想；認為",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1058,
+    "word": "enclose",
+    "type": "content_word",
+    "meaning": "圍住；附上；封入",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1059,
+    "word": "disclose",
+    "type": "content_word",
+    "meaning": "揭露；透露；公開（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1060,
+    "word": "compose",
+    "type": "content_word",
+    "meaning": "創作；構成；平靜",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1061,
+    "word": "catalog",
+    "type": "content_word",
+    "meaning": "目錄；型錄",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1062,
+    "word": "features",
+    "type": "content_word",
+    "meaning": "特點；功能；特色",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1063,
+    "word": "home",
+    "type": "content_word",
+    "meaning": "家；家庭；本國",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1064,
+    "word": "yard",
+    "type": "content_word",
+    "meaning": "庭院；碼（長度單位）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1065,
+    "word": "leisure",
+    "type": "content_word",
+    "meaning": "閒暇；休閒；悠閒",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1066,
+    "word": "clothing",
+    "type": "content_word",
+    "meaning": "衣物；服裝；服飾",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1067,
+    "word": "available",
+    "type": "content_word",
+    "meaning": "可用的；可取得的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1068,
+    "word": "day",
+    "type": "content_word",
+    "meaning": "天；白天；日子",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1069,
+    "word": "bleak",
+    "type": "content_word",
+    "meaning": "荒涼的；慘淡的；陰冷的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1070,
+    "word": "rigid",
+    "type": "content_word",
+    "meaning": "嚴格的；僵硬的；不靈活的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1071,
+    "word": "brisk",
+    "type": "content_word",
+    "meaning": "輕快的；精力充沛的；清新的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1072,
+    "word": "seatbelt",
+    "type": "content_word",
+    "meaning": "安全帶；座椅安全帶",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1073,
+    "word": "driving",
+    "type": "content_word",
+    "meaning": "駕駛；行車",
+    "phonetic": null,
+    "part_of_speech": "n/adj"
+  },
+  {
+    "id": 1074,
+    "word": "compulsory",
+    "type": "content_word",
+    "meaning": "強制性的；義務的；必修的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1075,
+    "word": "responsibility",
+    "type": "content_word",
+    "meaning": "責任；義務；職責",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1076,
+    "word": "duty",
+    "type": "content_word",
+    "meaning": "責任；義務；關稅",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1077,
+    "word": "trump",
+    "type": "content_word",
+    "meaning": "王牌；壓倒；超越",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 1078,
+    "word": "administration",
+    "type": "content_word",
+    "meaning": "行政；管理；任期",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1079,
+    "word": "issued",
+    "type": "content_word",
+    "meaning": "發出；頒布（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1080,
+    "word": "immigrants",
+    "type": "content_word",
+    "meaning": "移民；外來移民",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1081,
+    "word": "confirm",
+    "type": "content_word",
+    "meaning": "確認；確定；證實",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1082,
+    "word": "explore",
+    "type": "content_word",
+    "meaning": "探索；探勘；調查",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1083,
+    "word": "manifest",
+    "type": "content_word",
+    "meaning": "表明；顯現；明顯的",
+    "phonetic": null,
+    "part_of_speech": "v/adj"
+  },
+  {
+    "id": 1084,
+    "word": "deport",
+    "type": "content_word",
+    "meaning": "驅逐出境；遣返；驅逐（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1085,
+    "word": "ai",
+    "type": "content_word",
+    "meaning": "人工智慧（縮寫）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1086,
+    "word": "technology",
+    "type": "content_word",
+    "meaning": "技術；科技",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1087,
+    "word": "promising",
+    "type": "content_word",
+    "meaning": "有前景的；有希望的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1088,
+    "word": "development",
+    "type": "content_word",
+    "meaning": "發展；開發；進展",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1089,
+    "word": "cooperation",
+    "type": "content_word",
+    "meaning": "合作；協作；配合",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1090,
+    "word": "manipulation",
+    "type": "content_word",
+    "meaning": "操控；操縱；欺騙",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1091,
+    "word": "confrontation",
+    "type": "content_word",
+    "meaning": "對抗；對立；正面衝突",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1092,
+    "word": "incorporation",
+    "type": "content_word",
+    "meaning": "整合；合併；法人組織（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1093,
+    "word": "teenagers'",
+    "type": "content_word",
+    "meaning": "青少年的（所有格）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1094,
+    "word": "social",
+    "type": "content_word",
+    "meaning": "社交的；社會的；社群的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1095,
+    "word": "media",
+    "type": "content_word",
+    "meaning": "媒體；傳播媒介",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1096,
+    "word": "body",
+    "type": "content_word",
+    "meaning": "身體；本體；主體",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1097,
+    "word": "image",
+    "type": "content_word",
+    "meaning": "形象；圖像；印象",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1098,
+    "word": "anxiety",
+    "type": "content_word",
+    "meaning": "焦慮；憂慮；渴望",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1099,
+    "word": "infatuation",
+    "type": "content_word",
+    "meaning": "迷戀；痴迷；熱戀（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1100,
+    "word": "negotiation",
+    "type": "content_word",
+    "meaning": "談判；協商；交涉",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1101,
+    "word": "toleration",
+    "type": "content_word",
+    "meaning": "容忍；寬容；忍受",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1102,
+    "word": "configuration",
+    "type": "content_word",
+    "meaning": "配置；結構；佈置",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1103,
+    "word": "follow",
+    "type": "content_word",
+    "meaning": "跟隨；遵循；了解",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1104,
+    "word": "lives",
+    "type": "content_word",
+    "meaning": "生活；生命",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1105,
+    "word": "seclusion",
+    "type": "content_word",
+    "meaning": "隱居；隔離；幽居",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1106,
+    "word": "entitlements",
+    "type": "content_word",
+    "meaning": "權利；福利",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1107,
+    "word": "celebrities",
+    "type": "content_word",
+    "meaning": "名人；明星；知名人士（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1108,
+    "word": "archives",
+    "type": "content_word",
+    "meaning": "檔案庫；檔案",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1109,
+    "word": "receiving",
+    "type": "content_word",
+    "meaning": "接收；收到",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1110,
+    "word": "invitation",
+    "type": "content_word",
+    "meaning": "邀請；邀請函",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1111,
+    "word": "join",
+    "type": "content_word",
+    "meaning": "加入；參加；連接",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1112,
+    "word": "rachel",
+    "type": "content_word",
+    "meaning": "蕾切爾（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1113,
+    "word": "felt",
+    "type": "content_word",
+    "meaning": "感覺（過去式）；毛氈",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 1114,
+    "word": "soothed",
+    "type": "content_word",
+    "meaning": "安撫；緩和（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1115,
+    "word": "aggravated",
+    "type": "content_word",
+    "meaning": "加重的；惱怒的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1116,
+    "word": "flattered",
+    "type": "content_word",
+    "meaning": "受寵若驚的；受奉承的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1117,
+    "word": "need",
+    "type": "content_word",
+    "meaning": "需要；需求；必要",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 1118,
+    "word": "aware",
+    "type": "content_word",
+    "meaning": "意識到的；知曉的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1119,
+    "word": "events",
+    "type": "content_word",
+    "meaning": "事件；活動",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1120,
+    "word": "often",
+    "type": "content_word",
+    "meaning": "經常；通常；頻繁地",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 1121,
+    "word": "create",
+    "type": "content_word",
+    "meaning": "創造；創建；製作",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1122,
+    "word": "challenging",
+    "type": "content_word",
+    "meaning": "有挑戰性的；困難的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1123,
+    "word": "handling",
+    "type": "content_word",
+    "meaning": "處理；操作",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1124,
+    "word": "details",
+    "type": "content_word",
+    "meaning": "細節；詳情",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1125,
+    "word": "transportation",
+    "type": "content_word",
+    "meaning": "運輸；交通；搬運",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1126,
+    "word": "registration",
+    "type": "content_word",
+    "meaning": "登記；註冊；報名",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1127,
+    "word": "facilities",
+    "type": "content_word",
+    "meaning": "設施；便利設施",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1128,
+    "word": "logistics",
+    "type": "content_word",
+    "meaning": "物流；後勤；統籌安排（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1129,
+    "word": "affairs",
+    "type": "content_word",
+    "meaning": "事務；事件；業務",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1130,
+    "word": "assessments",
+    "type": "content_word",
+    "meaning": "評估；評量",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1131,
+    "word": "enactments",
+    "type": "content_word",
+    "meaning": "制定；法令",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1132,
+    "word": "arthritis",
+    "type": "content_word",
+    "meaning": "關節炎；關節痛",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1133,
+    "word": "julian",
+    "type": "content_word",
+    "meaning": "朱利安（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1134,
+    "word": "want",
+    "type": "content_word",
+    "meaning": "想要；希望；需要",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1135,
+    "word": "visit",
+    "type": "content_word",
+    "meaning": "拜訪；參觀；探望",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 1136,
+    "word": "london",
+    "type": "content_word",
+    "meaning": "倫敦（地名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1137,
+    "word": "flight",
+    "type": "content_word",
+    "meaning": "航班；飛行；逃跑",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1138,
+    "word": "hours",
+    "type": "content_word",
+    "meaning": "小時；時間",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1139,
+    "word": "suffering",
+    "type": "content_word",
+    "meaning": "痛苦；受苦",
+    "phonetic": null,
+    "part_of_speech": "n/adj"
+  },
+  {
+    "id": 1140,
+    "word": "pleased",
+    "type": "content_word",
+    "meaning": "高興的；喜悅的；滿意的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1141,
+    "word": "used",
+    "type": "content_word",
+    "meaning": "習慣於；使用過的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1142,
+    "word": "consistent",
+    "type": "content_word",
+    "meaning": "一致的；始終如一的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1143,
+    "word": "accomplished",
+    "type": "content_word",
+    "meaning": "完成的；有才能的；熟練的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1144,
+    "word": "artist",
+    "type": "content_word",
+    "meaning": "藝術家；畫家",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1145,
+    "word": "brilliant",
+    "type": "content_word",
+    "meaning": "出色的；聰明的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1146,
+    "word": "mathematician",
+    "type": "content_word",
+    "meaning": "數學家；數學專家",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1147,
+    "word": "else",
+    "type": "content_word",
+    "meaning": "另外；其他的；還有",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 1148,
+    "word": "finished",
+    "type": "content_word",
+    "meaning": "完成的；結束（過去式）",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 1149,
+    "word": "double",
+    "type": "content_word",
+    "meaning": "雙倍；雙重；兩倍的",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 1150,
+    "word": "check",
+    "type": "content_word",
+    "meaning": "檢查；核對；支票",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 1151,
+    "word": "figures",
+    "type": "content_word",
+    "meaning": "數字；人物；身材",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1152,
+    "word": "anymore",
+    "type": "content_word",
+    "meaning": "再也不；不再；不復",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 1153,
+    "word": "sony",
+    "type": "content_word",
+    "meaning": "索尼（公司名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1154,
+    "word": "model",
+    "type": "content_word",
+    "meaning": "型號；模型；模特兒",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1155,
+    "word": "costing",
+    "type": "content_word",
+    "meaning": "花費；成本",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1156,
+    "word": "twenty-nine",
+    "type": "content_word",
+    "meaning": "二十九",
+    "phonetic": null,
+    "part_of_speech": "num"
+  },
+  {
+    "id": 1157,
+    "word": "dollars",
+    "type": "content_word",
+    "meaning": "美元",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1158,
+    "word": "economize",
+    "type": "content_word",
+    "meaning": "節省；節約；縮減開支",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1159,
+    "word": "economical",
+    "type": "content_word",
+    "meaning": "節省的；經濟的；划算的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1160,
+    "word": "economy",
+    "type": "content_word",
+    "meaning": "經濟；節約；制度",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1161,
+    "word": "economic",
+    "type": "content_word",
+    "meaning": "經濟的；財政的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1162,
+    "word": "board",
+    "type": "content_word",
+    "meaning": "董事會；委員會；板子",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1163,
+    "word": "immediately",
+    "type": "content_word",
+    "meaning": "立即；立刻；馬上",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 1164,
+    "word": "discuss",
+    "type": "content_word",
+    "meaning": "討論；商議；辯論",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1165,
+    "word": "merger",
+    "type": "content_word",
+    "meaning": "合併；兼併",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1166,
+    "word": "proposal",
+    "type": "content_word",
+    "meaning": "提案；建議；求婚",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1167,
+    "word": "met",
+    "type": "content_word",
+    "meaning": "遇見（過去式）；符合",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1168,
+    "word": "meeting",
+    "type": "content_word",
+    "meaning": "會議；集會",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1169,
+    "word": "took",
+    "type": "content_word",
+    "meaning": "拿取；花費（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1170,
+    "word": "big",
+    "type": "content_word",
+    "meaning": "大的；重要的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1171,
+    "word": "decided",
+    "type": "content_word",
+    "meaning": "決定（過去式）；決心的",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1172,
+    "word": "am",
+    "type": "function_word",
+    "meaning": "是（第一人稱單數）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1173,
+    "word": "company",
+    "type": "content_word",
+    "meaning": "公司；企業；陪伴",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1174,
+    "word": "earning",
+    "type": "content_word",
+    "meaning": "賺取；獲得",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1175,
+    "word": "facing",
+    "type": "content_word",
+    "meaning": "面對；朝向",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1176,
+    "word": "financial",
+    "type": "content_word",
+    "meaning": "財務的；金融的；財政的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1177,
+    "word": "crisis",
+    "type": "content_word",
+    "meaning": "危機；困境；關鍵時刻",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1178,
+    "word": "overcome",
+    "type": "content_word",
+    "meaning": "克服；戰勝；征服",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1179,
+    "word": "situations",
+    "type": "content_word",
+    "meaning": "情況；狀況",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1180,
+    "word": "peter",
+    "type": "content_word",
+    "meaning": "彼得（人名）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1181,
+    "word": "easy-going",
+    "type": "content_word",
+    "meaning": "隨和的；悠閒的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1182,
+    "word": "office",
+    "type": "content_word",
+    "meaning": "辦公室；職務；機構",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1183,
+    "word": "therefore",
+    "type": "function_word",
+    "meaning": "因此；所以",
+    "phonetic": null,
+    "part_of_speech": "conj"
+  },
+  {
+    "id": 1184,
+    "word": "colleagues",
+    "type": "content_word",
+    "meaning": "同事；同僚",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1185,
+    "word": "men",
+    "type": "content_word",
+    "meaning": "男人；人類（複數）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1186,
+    "word": "caused",
+    "type": "content_word",
+    "meaning": "引起；造成（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1187,
+    "word": "lack",
+    "type": "content_word",
+    "meaning": "缺乏；不足；需要",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 1188,
+    "word": "work-life",
+    "type": "content_word",
+    "meaning": "工作與生活的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1189,
+    "word": "balance",
+    "type": "content_word",
+    "meaning": "平衡；均衡；結餘",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1190,
+    "word": "nail",
+    "type": "content_word",
+    "meaning": "釘子；指甲（慣用語：一針見血）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1191,
+    "word": "head",
+    "type": "content_word",
+    "meaning": "頭；領導；前往",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 1192,
+    "word": "bit",
+    "type": "content_word",
+    "meaning": "一點；稍微；咬（過去式）",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  },
+  {
+    "id": 1193,
+    "word": "bullet",
+    "type": "content_word",
+    "meaning": "子彈；彈頭（慣用語：硬撐下去）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1194,
+    "word": "broke",
+    "type": "content_word",
+    "meaning": "破裂；打破（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1195,
+    "word": "ice",
+    "type": "content_word",
+    "meaning": "冰；冰塊（慣用語：打破僵局）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1196,
+    "word": "started",
+    "type": "content_word",
+    "meaning": "開始（過去式）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1197,
+    "word": "looking",
+    "type": "content_word",
+    "meaning": "尋找；看著",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1198,
+    "word": "opportunities",
+    "type": "content_word",
+    "meaning": "機會；機遇",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1199,
+    "word": "satisfying",
+    "type": "content_word",
+    "meaning": "令人滿足的；有成就感的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1200,
+    "word": "satisfy",
+    "type": "content_word",
+    "meaning": "滿足；令…滿意；符合",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1201,
+    "word": "unsatisfied",
+    "type": "content_word",
+    "meaning": "不滿足的；未滿意的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1202,
+    "word": "unsatisfying",
+    "type": "content_word",
+    "meaning": "令人不滿意的；無成就感的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1203,
+    "word": "routine",
+    "type": "content_word",
+    "meaning": "例行公事；日常慣例；常規",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1204,
+    "word": "levels",
+    "type": "content_word",
+    "meaning": "程度；水平；層級",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1205,
+    "word": "lowering",
+    "type": "content_word",
+    "meaning": "降低；削減",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1206,
+    "word": "lowered",
+    "type": "content_word",
+    "meaning": "降低的；降低（過去式）",
+    "phonetic": null,
+    "part_of_speech": "adj/v"
+  },
+  {
+    "id": 1207,
+    "word": "covid-19",
+    "type": "content_word",
+    "meaning": "新冠肺炎；新冠病毒",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1208,
+    "word": "teachers",
+    "type": "content_word",
+    "meaning": "老師；教師",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1209,
+    "word": "offering",
+    "type": "content_word",
+    "meaning": "提供；呈現；供品",
+    "phonetic": null,
+    "part_of_speech": "v/n"
+  },
+  {
+    "id": 1210,
+    "word": "courses",
+    "type": "content_word",
+    "meaning": "課程；路線",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1211,
+    "word": "combining",
+    "type": "content_word",
+    "meaning": "結合；合併",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1212,
+    "word": "face-to-face",
+    "type": "content_word",
+    "meaning": "面對面的；當面的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1213,
+    "word": "online",
+    "type": "content_word",
+    "meaning": "線上的；上網的；網路的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1214,
+    "word": "formats",
+    "type": "content_word",
+    "meaning": "格式；形式；版本",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1215,
+    "word": "capable",
+    "type": "content_word",
+    "meaning": "有能力的；能夠的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1216,
+    "word": "reliable",
+    "type": "content_word",
+    "meaning": "可靠的；值得信賴的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1217,
+    "word": "composed",
+    "type": "content_word",
+    "meaning": "鎮定的；由…組成的（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1218,
+    "word": "adherent",
+    "type": "content_word",
+    "meaning": "遵守的；擁護者",
+    "phonetic": null,
+    "part_of_speech": "adj/n"
+  },
+  {
+    "id": 1219,
+    "word": "avoids",
+    "type": "content_word",
+    "meaning": "避免（第三人稱）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1220,
+    "word": "unnecessary",
+    "type": "content_word",
+    "meaning": "不必要的；多餘的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1221,
+    "word": "items",
+    "type": "content_word",
+    "meaning": "項目；條目；物品",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1222,
+    "word": "spend",
+    "type": "content_word",
+    "meaning": "花費；花時間；消耗",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1223,
+    "word": "spending",
+    "type": "content_word",
+    "meaning": "支出；消費（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1224,
+    "word": "expand",
+    "type": "content_word",
+    "meaning": "擴張；擴大；延伸",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1225,
+    "word": "factory",
+    "type": "content_word",
+    "meaning": "工廠；製造廠",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1226,
+    "word": "wetlands",
+    "type": "content_word",
+    "meaning": "溼地；沼澤地",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1227,
+    "word": "highly",
+    "type": "content_word",
+    "meaning": "高度地；非常；極其",
+    "phonetic": null,
+    "part_of_speech": "adv"
+  },
+  {
+    "id": 1228,
+    "word": "controversial",
+    "type": "content_word",
+    "meaning": "有爭議的；引起爭論的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1229,
+    "word": "environmental",
+    "type": "content_word",
+    "meaning": "環境的；環保的；生態的",
+    "phonetic": null,
+    "part_of_speech": "adj"
+  },
+  {
+    "id": 1230,
+    "word": "raising",
+    "type": "content_word",
+    "meaning": "提高；引起；養育（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1231,
+    "word": "raise",
+    "type": "content_word",
+    "meaning": "提高；增加；養育",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1232,
+    "word": "heart",
+    "type": "content_word",
+    "meaning": "心臟；內心；核心",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1233,
+    "word": "disease",
+    "type": "content_word",
+    "meaning": "疾病；病症；疾患",
+    "phonetic": null,
+    "part_of_speech": "n"
+  },
+  {
+    "id": 1234,
+    "word": "contribute",
+    "type": "content_word",
+    "meaning": "貢獻；促成；投稿（正確答案）",
+    "phonetic": null,
+    "part_of_speech": "v"
+  },
+  {
+    "id": 1235,
+    "word": "appeal",
+    "type": "content_word",
+    "meaning": "呼籲；吸引力；上訴",
+    "phonetic": null,
+    "part_of_speech": "n/v"
+  }
+]

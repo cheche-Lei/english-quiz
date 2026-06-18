@@ -1,0 +1,3252 @@
+[
+  {
+    "id": 110001,
+    "year": 110,
+    "section": "vocabulary",
+    "number": 1,
+    "question": "In the literary history of the world, two of the greatest love stories have always been very popular and ______ - Shakespeare's Romeo and Juliet and the Chinese folk tale: The Cowherd and the Weaver Girl.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "intertwining"
+      },
+      {
+        "key": "B",
+        "text": "influential"
+      },
+      {
+        "key": "C",
+        "text": "arguable"
+      },
+      {
+        "key": "D",
+        "text": "sensible"
+      }
+    ]
+  },
+  {
+    "id": 110002,
+    "year": 110,
+    "section": "vocabulary",
+    "number": 2,
+    "question": "Some critics argue that if people rely on alternative medicine too much, they could delay getting treatment for potentially serious problems or possibly ______ illness.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "well-known"
+      },
+      {
+        "key": "B",
+        "text": "eye-catching"
+      },
+      {
+        "key": "C",
+        "text": "life-threatening"
+      },
+      {
+        "key": "D",
+        "text": "long-lasting"
+      }
+    ]
+  },
+  {
+    "id": 110003,
+    "year": 110,
+    "section": "vocabulary",
+    "number": 3,
+    "question": "Sarah ______ Marian's help. She is thankful for her assistance.",
+    "answer": "A/D",
+    "options": [
+      {
+        "key": "A",
+        "text": "obtains"
+      },
+      {
+        "key": "B",
+        "text": "endures"
+      },
+      {
+        "key": "C",
+        "text": "motivates"
+      },
+      {
+        "key": "D",
+        "text": "appreciates"
+      }
+    ]
+  },
+  {
+    "id": 110004,
+    "year": 110,
+    "section": "vocabulary",
+    "number": 4,
+    "question": "Police are still ______ how the accident happened. They try to find more clues.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "puzzling"
+      },
+      {
+        "key": "B",
+        "text": "investigating"
+      },
+      {
+        "key": "C",
+        "text": "stalking"
+      },
+      {
+        "key": "D",
+        "text": "reinforcing"
+      }
+    ]
+  },
+  {
+    "id": 110005,
+    "year": 110,
+    "section": "vocabulary",
+    "number": 5,
+    "question": "______ food does not contain any meat or fish.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "Country"
+      },
+      {
+        "key": "B",
+        "text": "Processed"
+      },
+      {
+        "key": "C",
+        "text": "Greasy"
+      },
+      {
+        "key": "D",
+        "text": "Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 110006,
+    "year": 110,
+    "section": "vocabulary",
+    "number": 6,
+    "question": "Simon is ______. He is aggressive and prone to cause an argument.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "manipulative"
+      },
+      {
+        "key": "B",
+        "text": "confrontational"
+      },
+      {
+        "key": "C",
+        "text": "unanimous"
+      },
+      {
+        "key": "D",
+        "text": "dubious"
+      }
+    ]
+  },
+  {
+    "id": 110007,
+    "year": 110,
+    "section": "vocabulary",
+    "number": 7,
+    "question": "The United Nations Educational, Scientific and Cultural Organization is usually ______ to UNESCO.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "abbreviated"
+      },
+      {
+        "key": "B",
+        "text": "associated"
+      },
+      {
+        "key": "C",
+        "text": "abstracted"
+      },
+      {
+        "key": "D",
+        "text": "affiliated"
+      }
+    ]
+  },
+  {
+    "id": 110008,
+    "year": 110,
+    "section": "vocabulary",
+    "number": 8,
+    "question": "The extinction of bees would have ______ effects for all other living things on earth.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "hypocritical"
+      },
+      {
+        "key": "B",
+        "text": "extroverted"
+      },
+      {
+        "key": "C",
+        "text": "vulnerable"
+      },
+      {
+        "key": "D",
+        "text": "catastrophic"
+      }
+    ]
+  },
+  {
+    "id": 110009,
+    "year": 110,
+    "section": "vocabulary",
+    "number": 9,
+    "question": "The delivery person was instructed to handle the ______ package with the utmost care.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "fragile"
+      },
+      {
+        "key": "B",
+        "text": "fertile"
+      },
+      {
+        "key": "C",
+        "text": "famished"
+      },
+      {
+        "key": "D",
+        "text": "fatigue"
+      }
+    ]
+  },
+  {
+    "id": 110010,
+    "year": 110,
+    "section": "vocabulary",
+    "number": 10,
+    "question": "Everyone has been talking about the hyper-violent thriller that has become a massive ______ ever since it launched on Netflix two weeks ago.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "cast"
+      },
+      {
+        "key": "B",
+        "text": "fling"
+      },
+      {
+        "key": "C",
+        "text": "medium"
+      },
+      {
+        "key": "D",
+        "text": "hit"
+      }
+    ]
+  },
+  {
+    "id": 110011,
+    "year": 110,
+    "section": "grammar",
+    "number": 11,
+    "question": "The couples make vows and promises to ______ each other in sickness and in health, through good and bad times.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "embark on"
+      },
+      {
+        "key": "B",
+        "text": "result in"
+      },
+      {
+        "key": "C",
+        "text": "care for"
+      },
+      {
+        "key": "D",
+        "text": "come up with"
+      }
+    ]
+  },
+  {
+    "id": 110012,
+    "year": 110,
+    "section": "grammar",
+    "number": 12,
+    "question": "Medicines should be ______ the reach of children.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "kept out of"
+      },
+      {
+        "key": "B",
+        "text": "kept in with"
+      },
+      {
+        "key": "C",
+        "text": "cut off"
+      },
+      {
+        "key": "D",
+        "text": "caught out"
+      }
+    ]
+  },
+  {
+    "id": 110013,
+    "year": 110,
+    "section": "grammar",
+    "number": 13,
+    "question": "Nowadays there are plenty of different methods teaching us how to live longer, from impossible diet plans to rigorous yoga routines, ______ suggest that you sleep before 10:00 p.m. and wake up at 4:00 a.m. to practice yoga daily.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "that"
+      },
+      {
+        "key": "B",
+        "text": "which"
+      },
+      {
+        "key": "C",
+        "text": "what"
+      },
+      {
+        "key": "D",
+        "text": "whom"
+      }
+    ]
+  },
+  {
+    "id": 110014,
+    "year": 110,
+    "section": "grammar",
+    "number": 14,
+    "question": "You don't have to pay for your first drink; it's ______.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "on sale"
+      },
+      {
+        "key": "B",
+        "text": "in season"
+      },
+      {
+        "key": "C",
+        "text": "on the house"
+      },
+      {
+        "key": "D",
+        "text": "on the go"
+      }
+    ]
+  },
+  {
+    "id": 110015,
+    "year": 110,
+    "section": "grammar",
+    "number": 15,
+    "question": "Stress relief is one of the most important factors for a longer life, and ______ suitable methods for releasing stress is important.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "have"
+      },
+      {
+        "key": "B",
+        "text": "having"
+      },
+      {
+        "key": "C",
+        "text": "being having"
+      },
+      {
+        "key": "D",
+        "text": "has"
+      }
+    ]
+  },
+  {
+    "id": 110016,
+    "year": 110,
+    "section": "grammar",
+    "number": 16,
+    "question": "Simon is working on three jobs while attending school. I hope he does not ______.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "bring the community to his knees"
+      },
+      {
+        "key": "B",
+        "text": "go to the end of the earth"
+      },
+      {
+        "key": "C",
+        "text": "make mountains out of molehills"
+      },
+      {
+        "key": "D",
+        "text": "bite off more than he can chew"
+      }
+    ]
+  },
+  {
+    "id": 110017,
+    "year": 110,
+    "section": "grammar",
+    "number": 17,
+    "question": "With her loud voice and colorful outfit, Martha always ______. She gets all the attention.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "cuts it out"
+      },
+      {
+        "key": "B",
+        "text": "takes a hike"
+      },
+      {
+        "key": "C",
+        "text": "takes center stage"
+      },
+      {
+        "key": "D",
+        "text": "stays put"
+      }
+    ]
+  },
+  {
+    "id": 110018,
+    "year": 110,
+    "section": "grammar",
+    "number": 18,
+    "question": "The current white rhino population ______ at only 17,000 to 18,000.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "is estimated"
+      },
+      {
+        "key": "B",
+        "text": "estimated"
+      },
+      {
+        "key": "C",
+        "text": "is estimating"
+      },
+      {
+        "key": "D",
+        "text": "estimates"
+      }
+    ]
+  },
+  {
+    "id": 110019,
+    "year": 110,
+    "section": "grammar",
+    "number": 19,
+    "question": "I would have bought a house last year if I ______ money then.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "have"
+      },
+      {
+        "key": "B",
+        "text": "had"
+      },
+      {
+        "key": "C",
+        "text": "would have"
+      },
+      {
+        "key": "D",
+        "text": "had had"
+      }
+    ]
+  },
+  {
+    "id": 110020,
+    "year": 110,
+    "section": "grammar",
+    "number": 20,
+    "question": "Sally likes vegetable in general, and broccoli ______.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "in particular"
+      },
+      {
+        "key": "B",
+        "text": "on the other hand"
+      },
+      {
+        "key": "C",
+        "text": "in truth"
+      },
+      {
+        "key": "D",
+        "text": "for example"
+      }
+    ]
+  },
+  {
+    "id": 110021,
+    "year": 110,
+    "section": "grammar",
+    "number": 21,
+    "question": "______ no denying that the quality of service is the main standard hotels are judged on.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is"
+      },
+      {
+        "key": "B",
+        "text": "They are"
+      },
+      {
+        "key": "C",
+        "text": "There has"
+      },
+      {
+        "key": "D",
+        "text": "There is"
+      }
+    ]
+  },
+  {
+    "id": 110022,
+    "year": 110,
+    "section": "grammar",
+    "number": 22,
+    "question": "The billionaire is happy to donate one million to the charity because it's just ______ for him.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "a drop in the bucket"
+      },
+      {
+        "key": "B",
+        "text": "a pipe dream"
+      },
+      {
+        "key": "C",
+        "text": "the lion's share"
+      },
+      {
+        "key": "D",
+        "text": "a long shot"
+      }
+    ]
+  },
+  {
+    "id": 110023,
+    "year": 110,
+    "section": "grammar",
+    "number": 23,
+    "question": "If we ______ our trip in advance, we would have booked the seats.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "should have planned"
+      },
+      {
+        "key": "B",
+        "text": "had planned"
+      },
+      {
+        "key": "C",
+        "text": "plan"
+      },
+      {
+        "key": "D",
+        "text": "planned"
+      }
+    ]
+  },
+  {
+    "id": 110024,
+    "year": 110,
+    "section": "grammar",
+    "number": 24,
+    "question": "It is essential ______ these instructions carefully to ensure his computer system has the technical capabilities he needs to fulfil the task.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "that he reads"
+      },
+      {
+        "key": "B",
+        "text": "he reads"
+      },
+      {
+        "key": "C",
+        "text": "that he read"
+      },
+      {
+        "key": "D",
+        "text": "he must read"
+      }
+    ]
+  },
+  {
+    "id": 110025,
+    "year": 110,
+    "section": "grammar",
+    "number": 25,
+    "question": "Please note that all applications must be received ______ Friday, December 10. Any late submission will not be accepted.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "no later than"
+      },
+      {
+        "key": "B",
+        "text": "no less than"
+      },
+      {
+        "key": "C",
+        "text": "no more than"
+      },
+      {
+        "key": "D",
+        "text": "no sooner than"
+      }
+    ]
+  },
+  {
+    "id": 111001,
+    "year": 111,
+    "section": "vocabulary",
+    "number": 1,
+    "question": "Different scientists, analyzing the same data, may arrive at wholly different and sometimes ______ interpretations.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "unsuitable"
+      },
+      {
+        "key": "B",
+        "text": "unintelligible"
+      },
+      {
+        "key": "C",
+        "text": "conflicting"
+      },
+      {
+        "key": "D",
+        "text": "invalid"
+      }
+    ]
+  },
+  {
+    "id": 111002,
+    "year": 111,
+    "section": "vocabulary",
+    "number": 2,
+    "question": "In some developing countries, the sales of imported brands are severely affected by the widespread availability of cheaper ______ goods that look almost exactly the same.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "counterfeit"
+      },
+      {
+        "key": "B",
+        "text": "smuggled"
+      },
+      {
+        "key": "C",
+        "text": "circulated"
+      },
+      {
+        "key": "D",
+        "text": "predominated"
+      }
+    ]
+  },
+  {
+    "id": 111003,
+    "year": 111,
+    "section": "vocabulary",
+    "number": 3,
+    "question": "The French philosopher Jean-Paul Sartre's ______ writing theme was that man is alone in the world and has to shape his own life.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "phenomenal"
+      },
+      {
+        "key": "B",
+        "text": "observant"
+      },
+      {
+        "key": "C",
+        "text": "superficial"
+      },
+      {
+        "key": "D",
+        "text": "dominant"
+      }
+    ]
+  },
+  {
+    "id": 111004,
+    "year": 111,
+    "section": "vocabulary",
+    "number": 4,
+    "question": "Some safe ______ methods are recommended by doctors to get fertility control.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "counteractive"
+      },
+      {
+        "key": "B",
+        "text": "contradictory"
+      },
+      {
+        "key": "C",
+        "text": "contrastive"
+      },
+      {
+        "key": "D",
+        "text": "contraceptive"
+      }
+    ]
+  },
+  {
+    "id": 111005,
+    "year": 111,
+    "section": "vocabulary",
+    "number": 5,
+    "question": "The prices of goods are soaring, and the government is trying very hard to fight the ______.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "inflation"
+      },
+      {
+        "key": "B",
+        "text": "deflation"
+      },
+      {
+        "key": "C",
+        "text": "reflation"
+      },
+      {
+        "key": "D",
+        "text": "conflation"
+      }
+    ]
+  },
+  {
+    "id": 111006,
+    "year": 111,
+    "section": "vocabulary",
+    "number": 6,
+    "question": "His interpersonal relationship does not take place in physical reality. Most of his friends are ______.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "fantastic"
+      },
+      {
+        "key": "B",
+        "text": "realistic"
+      },
+      {
+        "key": "C",
+        "text": "imaginary"
+      },
+      {
+        "key": "D",
+        "text": "imaginative"
+      }
+    ]
+  },
+  {
+    "id": 111007,
+    "year": 111,
+    "section": "vocabulary",
+    "number": 7,
+    "question": "John lost his life in a ______ effort to save the child from drowning.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "consequential"
+      },
+      {
+        "key": "B",
+        "text": "conscientious"
+      },
+      {
+        "key": "C",
+        "text": "contemporary"
+      },
+      {
+        "key": "D",
+        "text": "contemptuous"
+      }
+    ]
+  },
+  {
+    "id": 111008,
+    "year": 111,
+    "section": "vocabulary",
+    "number": 8,
+    "question": "How did a man of so little personal ______ get to be prime minister?",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "aversion"
+      },
+      {
+        "key": "B",
+        "text": "affection"
+      },
+      {
+        "key": "C",
+        "text": "charisma"
+      },
+      {
+        "key": "D",
+        "text": "affliction"
+      }
+    ]
+  },
+  {
+    "id": 111009,
+    "year": 111,
+    "section": "vocabulary",
+    "number": 9,
+    "question": "She's been in the ______ recently, following her heated debate on some political issues.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "limelight"
+      },
+      {
+        "key": "B",
+        "text": "daylight"
+      },
+      {
+        "key": "C",
+        "text": "fanlight"
+      },
+      {
+        "key": "D",
+        "text": "apple light"
+      }
+    ]
+  },
+  {
+    "id": 111010,
+    "year": 111,
+    "section": "vocabulary",
+    "number": 10,
+    "question": "I didn't ______ my high school classmate until she introduced herself to me at the conference.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "recognize"
+      },
+      {
+        "key": "B",
+        "text": "forget"
+      },
+      {
+        "key": "C",
+        "text": "overlook"
+      },
+      {
+        "key": "D",
+        "text": "neglect"
+      }
+    ]
+  },
+  {
+    "id": 111011,
+    "year": 111,
+    "section": "grammar",
+    "number": 11,
+    "question": "The suspect denies ______ into the house, but there is quite enough convincing evidence ______ him guilty.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "to break, proving"
+      },
+      {
+        "key": "B",
+        "text": "break, proven"
+      },
+      {
+        "key": "C",
+        "text": "broken, having proven"
+      },
+      {
+        "key": "D",
+        "text": "breaking, to prove"
+      }
+    ]
+  },
+  {
+    "id": 111012,
+    "year": 111,
+    "section": "grammar",
+    "number": 12,
+    "question": "Each of them ______ to bring ______ own book to the next class.",
+    "answer": "B/C",
+    "options": [
+      {
+        "key": "A",
+        "text": "are, his"
+      },
+      {
+        "key": "B",
+        "text": "is, their"
+      },
+      {
+        "key": "C",
+        "text": "is, his"
+      },
+      {
+        "key": "D",
+        "text": "are, them"
+      }
+    ]
+  },
+  {
+    "id": 111013,
+    "year": 111,
+    "section": "grammar",
+    "number": 13,
+    "question": "I'm not surprised that they are good students. They do nothing but ______.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "study"
+      },
+      {
+        "key": "B",
+        "text": "studied"
+      },
+      {
+        "key": "C",
+        "text": "studying"
+      },
+      {
+        "key": "D",
+        "text": "to study"
+      }
+    ]
+  },
+  {
+    "id": 111014,
+    "year": 111,
+    "section": "grammar",
+    "number": 14,
+    "question": "______, inform their parents.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "The children misbehave"
+      },
+      {
+        "key": "B",
+        "text": "Would the children misbehave"
+      },
+      {
+        "key": "C",
+        "text": "Were the children to misbehave"
+      },
+      {
+        "key": "D",
+        "text": "Should the children misbehave"
+      }
+    ]
+  },
+  {
+    "id": 111015,
+    "year": 111,
+    "section": "grammar",
+    "number": 15,
+    "question": "Supposing no one ______, what would you do with all the food you have prepared?",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "comes"
+      },
+      {
+        "key": "B",
+        "text": "came"
+      },
+      {
+        "key": "C",
+        "text": "had come"
+      },
+      {
+        "key": "D",
+        "text": "would come"
+      }
+    ]
+  },
+  {
+    "id": 111016,
+    "year": 111,
+    "section": "grammar",
+    "number": 16,
+    "question": "Adam has a lot of experience ______ teaching young children; moreover, he has considerable patience ______ them.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "at, from"
+      },
+      {
+        "key": "B",
+        "text": "for, for"
+      },
+      {
+        "key": "C",
+        "text": "with, towards"
+      },
+      {
+        "key": "D",
+        "text": "in, with"
+      }
+    ]
+  },
+  {
+    "id": 111017,
+    "year": 111,
+    "section": "grammar",
+    "number": 17,
+    "question": "If Kim thinks that I'm going to let her copy my math homework, she's ______.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "beating around the bush"
+      },
+      {
+        "key": "B",
+        "text": "getting stuck between a rock and a hard place"
+      },
+      {
+        "key": "C",
+        "text": "barking up at the wrong tree"
+      },
+      {
+        "key": "D",
+        "text": "standing up for herself"
+      }
+    ]
+  },
+  {
+    "id": 111018,
+    "year": 111,
+    "section": "grammar",
+    "number": 18,
+    "question": "I cannot ______ my new boss. He is too demanding.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "get up"
+      },
+      {
+        "key": "B",
+        "text": "get over"
+      },
+      {
+        "key": "C",
+        "text": "get on with"
+      },
+      {
+        "key": "D",
+        "text": "get out"
+      }
+    ]
+  },
+  {
+    "id": 111019,
+    "year": 111,
+    "section": "grammar",
+    "number": 19,
+    "question": "As a customer service representative, he has to deal with complaints from clients, ______ are hard to please.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "many of who"
+      },
+      {
+        "key": "B",
+        "text": "many of which"
+      },
+      {
+        "key": "C",
+        "text": "many of them"
+      },
+      {
+        "key": "D",
+        "text": "of whom many"
+      }
+    ]
+  },
+  {
+    "id": 111020,
+    "year": 111,
+    "section": "grammar",
+    "number": 20,
+    "question": "We feel very sorry to cancel the appointment ______, and we will do everything within our power to make up for it.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "at your earliest convenience"
+      },
+      {
+        "key": "B",
+        "text": "at your own risk"
+      },
+      {
+        "key": "C",
+        "text": "for your own trouble"
+      },
+      {
+        "key": "D",
+        "text": "on such short notice"
+      }
+    ]
+  },
+  {
+    "id": 111021,
+    "year": 111,
+    "section": "grammar",
+    "number": 21,
+    "question": "The monthly rent is the same ______ how many occupants there are.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "irrespective of"
+      },
+      {
+        "key": "B",
+        "text": "despite of"
+      },
+      {
+        "key": "C",
+        "text": "according to"
+      },
+      {
+        "key": "D",
+        "text": "in proportion as"
+      }
+    ]
+  },
+  {
+    "id": 111022,
+    "year": 111,
+    "section": "grammar",
+    "number": 22,
+    "question": "Animal rights groups are opposed ______ health and beauty products on animals.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "to test"
+      },
+      {
+        "key": "B",
+        "text": "testing"
+      },
+      {
+        "key": "C",
+        "text": "tests of"
+      },
+      {
+        "key": "D",
+        "text": "to testing"
+      }
+    ]
+  },
+  {
+    "id": 111023,
+    "year": 111,
+    "section": "grammar",
+    "number": 23,
+    "question": "A number of automobile ______ agencies are located on the lower level of the airport.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "renting"
+      },
+      {
+        "key": "B",
+        "text": "rents"
+      },
+      {
+        "key": "C",
+        "text": "rental"
+      },
+      {
+        "key": "D",
+        "text": "rented"
+      }
+    ]
+  },
+  {
+    "id": 111024,
+    "year": 111,
+    "section": "grammar",
+    "number": 24,
+    "question": "Some construction firms look for ways to ______ in order to earn a greater profit.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "cut short"
+      },
+      {
+        "key": "B",
+        "text": "cut corners"
+      },
+      {
+        "key": "C",
+        "text": "cut off"
+      },
+      {
+        "key": "D",
+        "text": "cut down"
+      }
+    ]
+  },
+  {
+    "id": 111025,
+    "year": 111,
+    "section": "grammar",
+    "number": 25,
+    "question": "You should have avoided ______ her divorce.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "to talk about"
+      },
+      {
+        "key": "B",
+        "text": "mentioning"
+      },
+      {
+        "key": "C",
+        "text": "to mention"
+      },
+      {
+        "key": "D",
+        "text": "being mentioned"
+      }
+    ]
+  },
+  {
+    "id": 112001,
+    "year": 112,
+    "section": "vocabulary",
+    "number": 1,
+    "question": "The famous scientist lost all ______ once his fabricated data came to light.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "credibility"
+      },
+      {
+        "key": "B",
+        "text": "credence"
+      },
+      {
+        "key": "C",
+        "text": "credulity"
+      },
+      {
+        "key": "D",
+        "text": "credo"
+      }
+    ]
+  },
+  {
+    "id": 112002,
+    "year": 112,
+    "section": "vocabulary",
+    "number": 2,
+    "question": "Nicole's ______ that she had stolen the money had shocked everyone.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "adjustment"
+      },
+      {
+        "key": "B",
+        "text": "admission"
+      },
+      {
+        "key": "C",
+        "text": "admittance"
+      },
+      {
+        "key": "D",
+        "text": "adoption"
+      }
+    ]
+  },
+  {
+    "id": 112003,
+    "year": 112,
+    "section": "vocabulary",
+    "number": 3,
+    "question": "Public ______ to the problem of litter has left the city's park in a total mess.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "disbelief"
+      },
+      {
+        "key": "B",
+        "text": "dispute"
+      },
+      {
+        "key": "C",
+        "text": "fastidiousness"
+      },
+      {
+        "key": "D",
+        "text": "indifference"
+      }
+    ]
+  },
+  {
+    "id": 112004,
+    "year": 112,
+    "section": "vocabulary",
+    "number": 4,
+    "question": "The cars are ______ in price, but far apart in terms of performance.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "communicative"
+      },
+      {
+        "key": "B",
+        "text": "compact"
+      },
+      {
+        "key": "C",
+        "text": "comparable"
+      },
+      {
+        "key": "D",
+        "text": "compassionate"
+      }
+    ]
+  },
+  {
+    "id": 112005,
+    "year": 112,
+    "section": "vocabulary",
+    "number": 5,
+    "question": "No new business can succeed without hard-working and ______ employees.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "compatible"
+      },
+      {
+        "key": "B",
+        "text": "competent"
+      },
+      {
+        "key": "C",
+        "text": "complacent"
+      },
+      {
+        "key": "D",
+        "text": "complimentary"
+      }
+    ]
+  },
+  {
+    "id": 112006,
+    "year": 112,
+    "section": "vocabulary",
+    "number": 6,
+    "question": "In a laboratory, it is important to be ______ when measuring substances.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "potential"
+      },
+      {
+        "key": "B",
+        "text": "peculiar"
+      },
+      {
+        "key": "C",
+        "text": "precise"
+      },
+      {
+        "key": "D",
+        "text": "primary"
+      }
+    ]
+  },
+  {
+    "id": 112007,
+    "year": 112,
+    "section": "vocabulary",
+    "number": 7,
+    "question": "The ______ for setting the drinking age at 18 is that self-control and good judgement are still being developed before that age.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "rationale"
+      },
+      {
+        "key": "B",
+        "text": "recession"
+      },
+      {
+        "key": "C",
+        "text": "retort"
+      },
+      {
+        "key": "D",
+        "text": "revulsion"
+      }
+    ]
+  },
+  {
+    "id": 112008,
+    "year": 112,
+    "section": "vocabulary",
+    "number": 8,
+    "question": "A microscope can ______ a cell and make it large for our eyes to see.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "modify"
+      },
+      {
+        "key": "B",
+        "text": "maintain"
+      },
+      {
+        "key": "C",
+        "text": "mislead"
+      },
+      {
+        "key": "D",
+        "text": "magnify"
+      }
+    ]
+  },
+  {
+    "id": 112009,
+    "year": 112,
+    "section": "vocabulary",
+    "number": 9,
+    "question": "The ______ child was found safe after a week-long search, but the criminal demanded $1 million in exchange for the child.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "invested"
+      },
+      {
+        "key": "B",
+        "text": "defeated"
+      },
+      {
+        "key": "C",
+        "text": "performed"
+      },
+      {
+        "key": "D",
+        "text": "kidnapped"
+      }
+    ]
+  },
+  {
+    "id": 112010,
+    "year": 112,
+    "section": "vocabulary",
+    "number": 10,
+    "question": "This country's military ______ near the border have raised concerns about a possible invasion, despite the claim to test their readiness of the armed forces.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "outskirts"
+      },
+      {
+        "key": "B",
+        "text": "wardrobes"
+      },
+      {
+        "key": "C",
+        "text": "maneuvers"
+      },
+      {
+        "key": "D",
+        "text": "parameters"
+      }
+    ]
+  },
+  {
+    "id": 112011,
+    "year": 112,
+    "section": "grammar",
+    "number": 11,
+    "question": "The doctor ______ the patient's cancer for several months now, and the patient is responding well to the treatment.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "has been treating"
+      },
+      {
+        "key": "B",
+        "text": "has been treated"
+      },
+      {
+        "key": "C",
+        "text": "is treating"
+      },
+      {
+        "key": "D",
+        "text": "treats"
+      }
+    ]
+  },
+  {
+    "id": 112012,
+    "year": 112,
+    "section": "grammar",
+    "number": 12,
+    "question": "This year, only two applicants joined the job interview, but ______ of the candidates was qualified for the job.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "both"
+      },
+      {
+        "key": "B",
+        "text": "either"
+      },
+      {
+        "key": "C",
+        "text": "neither"
+      },
+      {
+        "key": "D",
+        "text": "all"
+      }
+    ]
+  },
+  {
+    "id": 112013,
+    "year": 112,
+    "section": "grammar",
+    "number": 13,
+    "question": "There are lots of cover-ups in the business world, ______ involve fraud and corruption.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "one of them"
+      },
+      {
+        "key": "B",
+        "text": "some of them"
+      },
+      {
+        "key": "C",
+        "text": "one of which"
+      },
+      {
+        "key": "D",
+        "text": "some of which"
+      }
+    ]
+  },
+  {
+    "id": 112014,
+    "year": 112,
+    "section": "grammar",
+    "number": 14,
+    "question": "Dell was struggling ______ the demands of his boss.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "to keep up"
+      },
+      {
+        "key": "B",
+        "text": "to keep down"
+      },
+      {
+        "key": "C",
+        "text": "to keep in"
+      },
+      {
+        "key": "D",
+        "text": "to keep up with"
+      }
+    ]
+  },
+  {
+    "id": 112015,
+    "year": 112,
+    "section": "grammar",
+    "number": 15,
+    "question": "The keys to happier marriage include not ______ change from your spouse.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "demand"
+      },
+      {
+        "key": "B",
+        "text": "demanding"
+      },
+      {
+        "key": "C",
+        "text": "to demand"
+      },
+      {
+        "key": "D",
+        "text": "by demanding"
+      }
+    ]
+  },
+  {
+    "id": 112016,
+    "year": 112,
+    "section": "grammar",
+    "number": 16,
+    "question": "It is intriguing to travel in foreign lands ______ cultures are different from our own.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "with"
+      },
+      {
+        "key": "B",
+        "text": "which"
+      },
+      {
+        "key": "C",
+        "text": "whose"
+      },
+      {
+        "key": "D",
+        "text": "what"
+      }
+    ]
+  },
+  {
+    "id": 112017,
+    "year": 112,
+    "section": "grammar",
+    "number": 17,
+    "question": "______ you have any questions, please do not hesitate to contact us.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "Should"
+      },
+      {
+        "key": "B",
+        "text": "Would"
+      },
+      {
+        "key": "C",
+        "text": "Could"
+      },
+      {
+        "key": "D",
+        "text": "Will"
+      }
+    ]
+  },
+  {
+    "id": 112018,
+    "year": 112,
+    "section": "grammar",
+    "number": 18,
+    "question": "Zoey moved to New York on her own when she was 17, ______ her family in Louisiana.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "left aside"
+      },
+      {
+        "key": "B",
+        "text": "leaving behind"
+      },
+      {
+        "key": "C",
+        "text": "leaving aside"
+      },
+      {
+        "key": "D",
+        "text": "to leave behind"
+      }
+    ]
+  },
+  {
+    "id": 112019,
+    "year": 112,
+    "section": "grammar",
+    "number": 19,
+    "question": "If you have something to say about his notorious behavior, ______. It is no use to complain to me.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "say nothing of it"
+      },
+      {
+        "key": "B",
+        "text": "enjoy yourself"
+      },
+      {
+        "key": "C",
+        "text": "like it or not"
+      },
+      {
+        "key": "D",
+        "text": "say it to his face"
+      }
+    ]
+  },
+  {
+    "id": 112020,
+    "year": 112,
+    "section": "grammar",
+    "number": 20,
+    "question": "______ entering the concert hall, I noticed that refreshments were being served.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "On"
+      },
+      {
+        "key": "B",
+        "text": "About"
+      },
+      {
+        "key": "C",
+        "text": "To"
+      },
+      {
+        "key": "D",
+        "text": "Of"
+      }
+    ]
+  },
+  {
+    "id": 112021,
+    "year": 112,
+    "section": "grammar",
+    "number": 21,
+    "question": "Only if the arrogant man sees the world through the eyes of a child ______ truly appreciate natural beauty.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "he"
+      },
+      {
+        "key": "B",
+        "text": "that he"
+      },
+      {
+        "key": "C",
+        "text": "he does"
+      },
+      {
+        "key": "D",
+        "text": "does he"
+      }
+    ]
+  },
+  {
+    "id": 112022,
+    "year": 112,
+    "section": "grammar",
+    "number": 22,
+    "question": "Though Abby may seem like a simple person when you first meet her, there's more to her ______.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "than meet the eyes"
+      },
+      {
+        "key": "B",
+        "text": "than meets the eye"
+      },
+      {
+        "key": "C",
+        "text": "then meets the eye"
+      },
+      {
+        "key": "D",
+        "text": "yet meets the eye"
+      }
+    ]
+  },
+  {
+    "id": 112023,
+    "year": 112,
+    "section": "grammar",
+    "number": 23,
+    "question": "That restaurant managed to survive the pandemic ______.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "one way or another"
+      },
+      {
+        "key": "B",
+        "text": "by no means"
+      },
+      {
+        "key": "C",
+        "text": "in no way"
+      },
+      {
+        "key": "D",
+        "text": "at all"
+      }
+    ]
+  },
+  {
+    "id": 112024,
+    "year": 112,
+    "section": "grammar",
+    "number": 24,
+    "question": "\"My son doesn't mind fruit, but vegetables are a whole different story.\" That means ______",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "My son doesn't like fruit, but he likes vegetables."
+      },
+      {
+        "key": "B",
+        "text": "My son doesn't like either fruit or vegetables."
+      },
+      {
+        "key": "C",
+        "text": "My son eats fruit but not vegetables."
+      },
+      {
+        "key": "D",
+        "text": "My son doesn't eat fruit, but he eats vegetables."
+      }
+    ]
+  },
+  {
+    "id": 112025,
+    "year": 112,
+    "section": "grammar",
+    "number": 25,
+    "question": "\"Tyler is no less intelligent than his brother\" means the same as \"Tyler is ______ his brother.\"",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "more stupid than"
+      },
+      {
+        "key": "B",
+        "text": "as smart as"
+      },
+      {
+        "key": "C",
+        "text": "sharper than"
+      },
+      {
+        "key": "D",
+        "text": "as stupid as"
+      }
+    ]
+  },
+  {
+    "id": 113001,
+    "year": 113,
+    "section": "vocabulary",
+    "number": 1,
+    "question": "That wide-eyed ______ look and those full lips reminded him of a fairytale princess.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "temporary"
+      },
+      {
+        "key": "B",
+        "text": "innocent"
+      },
+      {
+        "key": "C",
+        "text": "gradual"
+      },
+      {
+        "key": "D",
+        "text": "previous"
+      }
+    ]
+  },
+  {
+    "id": 113002,
+    "year": 113,
+    "section": "vocabulary",
+    "number": 2,
+    "question": "Health experts are now ______ that even a little exercise is far better than none at all.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "inheriting"
+      },
+      {
+        "key": "B",
+        "text": "surging"
+      },
+      {
+        "key": "C",
+        "text": "preaching"
+      },
+      {
+        "key": "D",
+        "text": "disposing"
+      }
+    ]
+  },
+  {
+    "id": 113003,
+    "year": 113,
+    "section": "vocabulary",
+    "number": 3,
+    "question": "The compensation bill offers the miners or their ______ as much as $100,000 apiece.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "survivors"
+      },
+      {
+        "key": "B",
+        "text": "knights"
+      },
+      {
+        "key": "C",
+        "text": "creators"
+      },
+      {
+        "key": "D",
+        "text": "outlines"
+      }
+    ]
+  },
+  {
+    "id": 113004,
+    "year": 113,
+    "section": "vocabulary",
+    "number": 4,
+    "question": "In African languages, there is a close ______ between sounds and letters.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "poultry"
+      },
+      {
+        "key": "B",
+        "text": "interpretation"
+      },
+      {
+        "key": "C",
+        "text": "reminder"
+      },
+      {
+        "key": "D",
+        "text": "correspondence"
+      }
+    ]
+  },
+  {
+    "id": 113005,
+    "year": 113,
+    "section": "vocabulary",
+    "number": 5,
+    "question": "In her difficulty, she turned down her eyelids again and ______ over face and neck.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "blushed"
+      },
+      {
+        "key": "B",
+        "text": "emerged"
+      },
+      {
+        "key": "C",
+        "text": "intended"
+      },
+      {
+        "key": "D",
+        "text": "consulted"
+      }
+    ]
+  },
+  {
+    "id": 113006,
+    "year": 113,
+    "section": "vocabulary",
+    "number": 6,
+    "question": "Scientists could not ______ the strange lights in the sky since there was no scientific proof.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "travel"
+      },
+      {
+        "key": "B",
+        "text": "prefer"
+      },
+      {
+        "key": "C",
+        "text": "cancel"
+      },
+      {
+        "key": "D",
+        "text": "explain"
+      }
+    ]
+  },
+  {
+    "id": 113007,
+    "year": 113,
+    "section": "vocabulary",
+    "number": 7,
+    "question": "Tom seemed polite enough, but his manner was distinctly ______.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "florid"
+      },
+      {
+        "key": "B",
+        "text": "frigid"
+      },
+      {
+        "key": "C",
+        "text": "fluid"
+      },
+      {
+        "key": "D",
+        "text": "fetid"
+      }
+    ]
+  },
+  {
+    "id": 113008,
+    "year": 113,
+    "section": "vocabulary",
+    "number": 8,
+    "question": "A ______ under international humanitarian law is a person who is not a member of his or her country's armed forces.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "charity"
+      },
+      {
+        "key": "B",
+        "text": "civilian"
+      },
+      {
+        "key": "C",
+        "text": "colleague"
+      },
+      {
+        "key": "D",
+        "text": "council"
+      }
+    ]
+  },
+  {
+    "id": 113009,
+    "year": 113,
+    "section": "vocabulary",
+    "number": 9,
+    "question": "The vessel showcases the impeccable British craftsmanship for which Princess is ______, with a vast teak deck and gleaming stainless-steel rails.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "edible"
+      },
+      {
+        "key": "B",
+        "text": "captive"
+      },
+      {
+        "key": "C",
+        "text": "renowned"
+      },
+      {
+        "key": "D",
+        "text": "mournful"
+      }
+    ]
+  },
+  {
+    "id": 113010,
+    "year": 113,
+    "section": "vocabulary",
+    "number": 10,
+    "question": "While walking along a side street, John was ______ by three youths.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "boycotted"
+      },
+      {
+        "key": "B",
+        "text": "conveyed"
+      },
+      {
+        "key": "C",
+        "text": "looped"
+      },
+      {
+        "key": "D",
+        "text": "mugged"
+      }
+    ]
+  },
+  {
+    "id": 113011,
+    "year": 113,
+    "section": "grammar",
+    "number": 11,
+    "question": "In most cases, rabbits can keep themselves ______ with the help of their owners.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "cleanly"
+      },
+      {
+        "key": "B",
+        "text": "cleanliness"
+      },
+      {
+        "key": "C",
+        "text": "clean"
+      },
+      {
+        "key": "D",
+        "text": "to clean"
+      }
+    ]
+  },
+  {
+    "id": 113012,
+    "year": 113,
+    "section": "grammar",
+    "number": 12,
+    "question": "Read the instructions carefully before starting to ______ the form.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "fill out"
+      },
+      {
+        "key": "B",
+        "text": "find out"
+      },
+      {
+        "key": "C",
+        "text": "fit in"
+      },
+      {
+        "key": "D",
+        "text": "feel like"
+      }
+    ]
+  },
+  {
+    "id": 113013,
+    "year": 113,
+    "section": "grammar",
+    "number": 13,
+    "question": "I have been in only three cities since I came to Taiwan. One is Taipei, and ______ are Taichung and Tainan.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "others"
+      },
+      {
+        "key": "B",
+        "text": "the other"
+      },
+      {
+        "key": "C",
+        "text": "other"
+      },
+      {
+        "key": "D",
+        "text": "the others"
+      }
+    ]
+  },
+  {
+    "id": 113014,
+    "year": 113,
+    "section": "grammar",
+    "number": 14,
+    "question": "Kevin said that you can get into the club for free if you wear red, but I'm taking it ______.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "with one stone"
+      },
+      {
+        "key": "B",
+        "text": "with a grain of salt"
+      },
+      {
+        "key": "C",
+        "text": "with flying colors"
+      },
+      {
+        "key": "D",
+        "text": "with a full deck"
+      }
+    ]
+  },
+  {
+    "id": 113015,
+    "year": 113,
+    "section": "grammar",
+    "number": 15,
+    "question": "By the end of this month, the new employees ______ a range of tasks and challenges that may turn out to be more difficult than they anticipated.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "will expose to"
+      },
+      {
+        "key": "B",
+        "text": "will have exposed to"
+      },
+      {
+        "key": "C",
+        "text": "will have been exposed to"
+      },
+      {
+        "key": "D",
+        "text": "will have been exposing to"
+      }
+    ]
+  },
+  {
+    "id": 113016,
+    "year": 113,
+    "section": "grammar",
+    "number": 16,
+    "question": "The farmhouse we stayed in was completely ______.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "off the beaten track"
+      },
+      {
+        "key": "B",
+        "text": "on the beaten track"
+      },
+      {
+        "key": "C",
+        "text": "off the well-worn track"
+      },
+      {
+        "key": "D",
+        "text": "on the well-worn track"
+      }
+    ]
+  },
+  {
+    "id": 113017,
+    "year": 113,
+    "section": "grammar",
+    "number": 17,
+    "question": "It is necessary ______ steps to amend our laws in order to free up these funds.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "take us"
+      },
+      {
+        "key": "B",
+        "text": "to take us"
+      },
+      {
+        "key": "C",
+        "text": "to us take"
+      },
+      {
+        "key": "D",
+        "text": "for us to take"
+      }
+    ]
+  },
+  {
+    "id": 113018,
+    "year": 113,
+    "section": "grammar",
+    "number": 18,
+    "question": "The report ______ that more resources ______ devoted to teaching four-year-olds.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "recommends; be"
+      },
+      {
+        "key": "B",
+        "text": "thinks; is"
+      },
+      {
+        "key": "C",
+        "text": "suggests; are"
+      },
+      {
+        "key": "D",
+        "text": "indicates; have"
+      }
+    ]
+  },
+  {
+    "id": 113019,
+    "year": 113,
+    "section": "grammar",
+    "number": 19,
+    "question": "He followed her to the family room and made sure she was safely ______ down before he left.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "laying"
+      },
+      {
+        "key": "B",
+        "text": "lying"
+      },
+      {
+        "key": "C",
+        "text": "lie"
+      },
+      {
+        "key": "D",
+        "text": "to lay"
+      }
+    ]
+  },
+  {
+    "id": 113020,
+    "year": 113,
+    "section": "grammar",
+    "number": 20,
+    "question": "Antonin Dvorak ______ as a major composer before he celebrated his fiftieth birthday in 1893.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "had emerged"
+      },
+      {
+        "key": "B",
+        "text": "has emerged"
+      },
+      {
+        "key": "C",
+        "text": "had been emerged"
+      },
+      {
+        "key": "D",
+        "text": "has been emerged"
+      }
+    ]
+  },
+  {
+    "id": 113021,
+    "year": 113,
+    "section": "grammar",
+    "number": 21,
+    "question": "Violence as a way of achieving racial justice is impractical because it is a descending ______ ending in destruction for all.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "force"
+      },
+      {
+        "key": "B",
+        "text": "legacy"
+      },
+      {
+        "key": "C",
+        "text": "spiral"
+      },
+      {
+        "key": "D",
+        "text": "boat"
+      }
+    ]
+  },
+  {
+    "id": 113022,
+    "year": 113,
+    "section": "grammar",
+    "number": 22,
+    "question": "However logical their explanation might be, the decision is simply not going to ______ with customers.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "flux"
+      },
+      {
+        "key": "B",
+        "text": "fling"
+      },
+      {
+        "key": "C",
+        "text": "flax"
+      },
+      {
+        "key": "D",
+        "text": "fly"
+      }
+    ]
+  },
+  {
+    "id": 113023,
+    "year": 113,
+    "section": "grammar",
+    "number": 23,
+    "question": "If Kathy ______ to resign, who would help us with managing the project?",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "were"
+      },
+      {
+        "key": "B",
+        "text": "is"
+      },
+      {
+        "key": "C",
+        "text": "be"
+      },
+      {
+        "key": "D",
+        "text": "was"
+      }
+    ]
+  },
+  {
+    "id": 113024,
+    "year": 113,
+    "section": "grammar",
+    "number": 24,
+    "question": "This hotel has been standing for over 50 years, and you can really see the ______ on the furniture in the room.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "up and down"
+      },
+      {
+        "key": "B",
+        "text": "wear and tear"
+      },
+      {
+        "key": "C",
+        "text": "here and there"
+      },
+      {
+        "key": "D",
+        "text": "ins and outs"
+      }
+    ]
+  },
+  {
+    "id": 113025,
+    "year": 113,
+    "section": "grammar",
+    "number": 25,
+    "question": "My father loves reading and also enjoys creating stories and ______ ideas for books and movies.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "calling at"
+      },
+      {
+        "key": "B",
+        "text": "colliding in"
+      },
+      {
+        "key": "C",
+        "text": "conjuring up"
+      },
+      {
+        "key": "D",
+        "text": "coming up"
+      }
+    ]
+  },
+  {
+    "id": 114001,
+    "year": 114,
+    "section": "vocabulary",
+    "number": 1,
+    "question": "The disaster relief fund will go ______ a new community center. However, many people disagree with the plan.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "inward"
+      },
+      {
+        "key": "B",
+        "text": "backwards"
+      },
+      {
+        "key": "C",
+        "text": "forward"
+      },
+      {
+        "key": "D",
+        "text": "towards"
+      }
+    ]
+  },
+  {
+    "id": 114002,
+    "year": 114,
+    "section": "vocabulary",
+    "number": 2,
+    "question": "The CEO refused to ______ whom he had made secret deals with to acquire the illegal products found in the facility he oversaw.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "suppose"
+      },
+      {
+        "key": "B",
+        "text": "enclose"
+      },
+      {
+        "key": "C",
+        "text": "disclose"
+      },
+      {
+        "key": "D",
+        "text": "compose"
+      }
+    ]
+  },
+  {
+    "id": 114003,
+    "year": 114,
+    "section": "vocabulary",
+    "number": 3,
+    "question": "The catalog features a ______ range of home, yard, leisure, automobile, and clothing products, all of which are available for next day delivery.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "bleak"
+      },
+      {
+        "key": "B",
+        "text": "rigid"
+      },
+      {
+        "key": "C",
+        "text": "brisk"
+      },
+      {
+        "key": "D",
+        "text": "vast"
+      }
+    ]
+  },
+  {
+    "id": 114004,
+    "year": 114,
+    "section": "vocabulary",
+    "number": 4,
+    "question": "In most countries, it is ______ to wear a seatbelt when you are driving.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "guilty"
+      },
+      {
+        "key": "B",
+        "text": "compulsory"
+      },
+      {
+        "key": "C",
+        "text": "responsibility"
+      },
+      {
+        "key": "D",
+        "text": "duty"
+      }
+    ]
+  },
+  {
+    "id": 114005,
+    "year": 114,
+    "section": "vocabulary",
+    "number": 5,
+    "question": "The Trump administration issued an order to ______ illegal immigrants.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "confirm"
+      },
+      {
+        "key": "B",
+        "text": "explore"
+      },
+      {
+        "key": "C",
+        "text": "manifest"
+      },
+      {
+        "key": "D",
+        "text": "deport"
+      }
+    ]
+  },
+  {
+    "id": 114006,
+    "year": 114,
+    "section": "vocabulary",
+    "number": 6,
+    "question": "The ______ of AI technology into teaching is a promising development.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "cooperation"
+      },
+      {
+        "key": "B",
+        "text": "manipulation"
+      },
+      {
+        "key": "C",
+        "text": "confrontation"
+      },
+      {
+        "key": "D",
+        "text": "incorporation"
+      }
+    ]
+  },
+  {
+    "id": 114007,
+    "year": 114,
+    "section": "vocabulary",
+    "number": 7,
+    "question": "Teenagers' ______ with social media can cause body image anxiety.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "infatuation"
+      },
+      {
+        "key": "B",
+        "text": "negotiation"
+      },
+      {
+        "key": "C",
+        "text": "toleration"
+      },
+      {
+        "key": "D",
+        "text": "configuration"
+      }
+    ]
+  },
+  {
+    "id": 114008,
+    "year": 114,
+    "section": "vocabulary",
+    "number": 8,
+    "question": "Many people follow the daily lives of ______ on social media.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "seclusion"
+      },
+      {
+        "key": "B",
+        "text": "entitlements"
+      },
+      {
+        "key": "C",
+        "text": "celebrities"
+      },
+      {
+        "key": "D",
+        "text": "archives"
+      }
+    ]
+  },
+  {
+    "id": 114009,
+    "year": 114,
+    "section": "vocabulary",
+    "number": 9,
+    "question": "When receiving the invitation to join the project, Rachel felt she was ______.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "soothed"
+      },
+      {
+        "key": "B",
+        "text": "aggravated"
+      },
+      {
+        "key": "C",
+        "text": "flattered"
+      },
+      {
+        "key": "D",
+        "text": "reminded"
+      }
+    ]
+  },
+  {
+    "id": 114010,
+    "year": 114,
+    "section": "vocabulary",
+    "number": 10,
+    "question": "You need to be aware that large events often create challenging ______ for the safe handling of many details, such as food, transportation, registration, and facilities.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "logistics"
+      },
+      {
+        "key": "B",
+        "text": "affairs"
+      },
+      {
+        "key": "C",
+        "text": "assessments"
+      },
+      {
+        "key": "D",
+        "text": "enactments"
+      }
+    ]
+  },
+  {
+    "id": 114011,
+    "year": 114,
+    "section": "grammar",
+    "number": 11,
+    "question": "______ arthritis, Julian does not want to visit London because the flight is more than 10 hours long.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "Suffering from"
+      },
+      {
+        "key": "B",
+        "text": "Pleased with"
+      },
+      {
+        "key": "C",
+        "text": "Used to"
+      },
+      {
+        "key": "D",
+        "text": "Consistent with"
+      }
+    ]
+  },
+  {
+    "id": 114012,
+    "year": 114,
+    "section": "grammar",
+    "number": 12,
+    "question": "He is not only an accomplished artist ______ a brilliant mathematician.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "but as well"
+      },
+      {
+        "key": "B",
+        "text": "but also"
+      },
+      {
+        "key": "C",
+        "text": "as well as"
+      },
+      {
+        "key": "D",
+        "text": "or else"
+      }
+    ]
+  },
+  {
+    "id": 114013,
+    "year": 114,
+    "section": "grammar",
+    "number": 13,
+    "question": "The report is ______ finished; I just need to double check some of the figures.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "no more than"
+      },
+      {
+        "key": "B",
+        "text": "more and more"
+      },
+      {
+        "key": "C",
+        "text": "anymore"
+      },
+      {
+        "key": "D",
+        "text": "more or less"
+      }
+    ]
+  },
+  {
+    "id": 114014,
+    "year": 114,
+    "section": "grammar",
+    "number": 14,
+    "question": "This new Sony model is more ______, costing twenty-nine dollars less than the last one.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "economize"
+      },
+      {
+        "key": "B",
+        "text": "economical"
+      },
+      {
+        "key": "C",
+        "text": "economy"
+      },
+      {
+        "key": "D",
+        "text": "economic"
+      }
+    ]
+  },
+  {
+    "id": 114015,
+    "year": 114,
+    "section": "grammar",
+    "number": 15,
+    "question": "The CEO recommended that the board ______ immediately to discuss the merger proposal.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "meets"
+      },
+      {
+        "key": "B",
+        "text": "has met"
+      },
+      {
+        "key": "C",
+        "text": "meet"
+      },
+      {
+        "key": "D",
+        "text": "meeting"
+      }
+    ]
+  },
+  {
+    "id": 114016,
+    "year": 114,
+    "section": "grammar",
+    "number": 16,
+    "question": "I took a big risk when I decided to leave my job but ______, I am now working for a better company and earning more money.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "because"
+      },
+      {
+        "key": "B",
+        "text": "result in"
+      },
+      {
+        "key": "C",
+        "text": "result"
+      },
+      {
+        "key": "D",
+        "text": "as a result"
+      }
+    ]
+  },
+  {
+    "id": 114017,
+    "year": 114,
+    "section": "grammar",
+    "number": 17,
+    "question": "Facing a financial crisis, that company is struggling to ______ more funds to overcome the difficult situations.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "live up to"
+      },
+      {
+        "key": "B",
+        "text": "hand in"
+      },
+      {
+        "key": "C",
+        "text": "come up with"
+      },
+      {
+        "key": "D",
+        "text": "look up to"
+      }
+    ]
+  },
+  {
+    "id": 114018,
+    "year": 114,
+    "section": "grammar",
+    "number": 18,
+    "question": "Peter is more easy-going than ______ in his office. Therefore, he is popular with his colleagues.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "any other man"
+      },
+      {
+        "key": "B",
+        "text": "any others"
+      },
+      {
+        "key": "C",
+        "text": "any other men"
+      },
+      {
+        "key": "D",
+        "text": "other men"
+      }
+    ]
+  },
+  {
+    "id": 114019,
+    "year": 114,
+    "section": "grammar",
+    "number": 19,
+    "question": "When the doctor said my stress was caused by a lack of work-life balance, she really ______.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "hit the nail on the head"
+      },
+      {
+        "key": "B",
+        "text": "bit the bullet"
+      },
+      {
+        "key": "C",
+        "text": "broke the ice"
+      },
+      {
+        "key": "D",
+        "text": "cut corners"
+      }
+    ]
+  },
+  {
+    "id": 114020,
+    "year": 114,
+    "section": "grammar",
+    "number": 20,
+    "question": "______ her current job, she started looking for new opportunities.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "Satisfying"
+      },
+      {
+        "key": "B",
+        "text": "To satisfy with"
+      },
+      {
+        "key": "C",
+        "text": "Unsatisfied with"
+      },
+      {
+        "key": "D",
+        "text": "Unsatisfying to"
+      }
+    ]
+  },
+  {
+    "id": 114021,
+    "year": 114,
+    "section": "grammar",
+    "number": 21,
+    "question": "Routine exercise may help ______ stress levels.",
+    "answer": "D",
+    "options": [
+      {
+        "key": "A",
+        "text": "to lowering"
+      },
+      {
+        "key": "B",
+        "text": "lowered"
+      },
+      {
+        "key": "C",
+        "text": "having lowered"
+      },
+      {
+        "key": "D",
+        "text": "lower"
+      }
+    ]
+  },
+  {
+    "id": 114022,
+    "year": 114,
+    "section": "grammar",
+    "number": 22,
+    "question": "After COVID-19, most teachers in Taiwan are ______ offering courses combining both face-to-face and online formats.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "capable of"
+      },
+      {
+        "key": "B",
+        "text": "reliable for"
+      },
+      {
+        "key": "C",
+        "text": "composed of"
+      },
+      {
+        "key": "D",
+        "text": "adherent to"
+      }
+    ]
+  },
+  {
+    "id": 114023,
+    "year": 114,
+    "section": "grammar",
+    "number": 23,
+    "question": "To save money, they avoids ______ unnecessary items.",
+    "answer": "C",
+    "options": [
+      {
+        "key": "A",
+        "text": "to spend on"
+      },
+      {
+        "key": "B",
+        "text": "spending with"
+      },
+      {
+        "key": "C",
+        "text": "spending on"
+      },
+      {
+        "key": "D",
+        "text": "to spend with"
+      }
+    ]
+  },
+  {
+    "id": 114024,
+    "year": 114,
+    "section": "grammar",
+    "number": 24,
+    "question": "The decision to expand the factory into the wetlands was highly controversial, ______ many environmental concerns.",
+    "answer": "A",
+    "options": [
+      {
+        "key": "A",
+        "text": "raising"
+      },
+      {
+        "key": "B",
+        "text": "to raise"
+      },
+      {
+        "key": "C",
+        "text": "that raised"
+      },
+      {
+        "key": "D",
+        "text": "for raising"
+      }
+    ]
+  },
+  {
+    "id": 114025,
+    "year": 114,
+    "section": "grammar",
+    "number": 25,
+    "question": "High levels of stress can ______ the development of heart disease.",
+    "answer": "B",
+    "options": [
+      {
+        "key": "A",
+        "text": "result from"
+      },
+      {
+        "key": "B",
+        "text": "contribute to"
+      },
+      {
+        "key": "C",
+        "text": "follow from"
+      },
+      {
+        "key": "D",
+        "text": "appeal to"
+      }
+    ]
+  }
+]
