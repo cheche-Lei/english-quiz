@@ -1,3 +1,4 @@
+// DEV NOTE: Do not use iterator spread syntax ([...set], [...map]) for Vercel compatibility. Use Array.from() instead.
 const KEY = 'eng-quiz-seen';
 
 export function getSeenIds(): Set<number> {
@@ -13,5 +14,5 @@ export function getSeenIds(): Set<number> {
 export function markSeen(id: number): void {
   const seen = getSeenIds();
   seen.add(id);
-  localStorage.setItem(KEY, JSON.stringify([...seen]));
+  localStorage.setItem(KEY, JSON.stringify(Array.from(seen)));
 }

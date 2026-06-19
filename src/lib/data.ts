@@ -1,3 +1,4 @@
+// DEV NOTE: Do not use iterator spread syntax ([...set], [...map]) for Vercel compatibility. Use Array.from() instead.
 import type { Question, Word, WordOccurrence, WordContextExample } from './types';
 import questionsRaw from '../data/questions.json';
 import wordsRaw from '../data/words.json';
@@ -106,7 +107,7 @@ export function getWordFrequency(wordId: number): number {
 
 export function getQuestionsForWord(wordId: number): Question[] {
   const qids = wordToQuestionIds.get(wordId) ?? new Set<number>();
-  return [...qids]
+  return Array.from(qids)
     .map(id => questionById.get(id))
     .filter((q): q is Question => !!q)
     .sort((a, b) => a.id - b.id);
