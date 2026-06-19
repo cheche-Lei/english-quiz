@@ -33,9 +33,7 @@ for (const occ of wordOccurrences) {
   wordToQuestionIds.get(occ.word_id)!.add(occ.question_id);
 }
 
-export const years: number[] = [
-  ...new Set(questions.map(q => q.year)),
-].sort((a, b) => a - b);
+export const years: number[] = Array.from( new Set(questions.map(q => q.year)) ).sort((a, b) => a - b);
 
 export const vocabQuestions: Question[] = questions
   .filter(q => q.section === 'vocabulary')
